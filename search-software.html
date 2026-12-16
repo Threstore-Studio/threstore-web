@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>搜索 - Threstore</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/images/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="static/css/store.css?v=28" rel="stylesheet"/>
+<link href="static/css/mono-ui.css?v=2" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=3" rel="stylesheet"/>
+<style id="site-theme"></style>
+<!--[if IE]><link rel="stylesheet" href="static/css/store.ie.css?v=18"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="search_page">
+<div id="global_header">
+<div class="content">
+<a class="logo" href="index.html">
+<img alt="Threstore" class="logo_img" src="static/images/logo_horizontal.png"/>
+</a>
+<nav class="supernav">
+<a class="active" href="index.html">商店</a>
+<a class="" href="community.html">社区</a>
+<a class="" href="library.html">库</a>
+<a class="" href="orders.html">订单</a>
+<a class="" href="friends.html">好友<span class="nav_badge">1</span></a>
+<a class="" href="chat.html">聊天</a>
+<a class="" href="about.html">关于</a>
+<a class="" href="support.html">客服</a>
+</nav>
+<div id="global_actions">
+<a class="install_btn" href="https://github.com/Threstore-Studio/Threstore-App/releases/latest"><svg height="14" viewbox="0 0 16 16" width="14"><path d="M7 1h2v8l3-3 1.4 1.4L8 12.8 2.6 7.4 4 6l3 3z M2 14h12v2H2z" fill="currentColor"></path></svg>安装 Threstore</a>
+<div class="inbox_widget" id="inbox_widget">
+<button aria-label="通知中心" class="inbox_bell" id="inbox_bell" title="通知中心" type="button">
+<svg aria-hidden="true" height="18" viewbox="0 0 20 20" width="18"><path d="M10 2a5 5 0 0 0-5 5v3.2c0 .6-.2 1.1-.6 1.5L3 13.5V15h14v-1.5l-1.4-1.8c-.4-.4-.6-.9-.6-1.5V7a5 5 0 0 0-5-5zm0 16a2.2 2.2 0 0 0 2.2-2H7.8A2.2 2.2 0 0 0 10 18z" fill="currentColor"></path></svg>
+<span class="inbox_badge hidden" id="inbox_badge">0</span>
+</button>
+<div class="inbox_panel" hidden="" id="inbox_panel">
+<div class="inbox_tabs">
+<button class="inbox_tab on" data-tab="events" type="button">消息 <span class="inbox_tab_n" id="inbox_tab_msg_n"></span></button>
+<button class="inbox_tab" data-tab="downloads" type="button">下载 <span class="inbox_tab_n" id="inbox_tab_dl_n"></span></button>
+<button class="inbox_readall" id="inbox_readall" title="全部标为已读" type="button">全部已读</button>
+</div>
+<div class="inbox_list" id="inbox_list"><div class="inbox_loading">加载中…</div></div>
+<a class="inbox_footer" href="chat.html">打开聊天 ›</a>
+</div>
+</div>
+<div class="account_menu dropdown">
+<button class="dropdown_trigger" type="button">
+<span class="avwrap av_nav f_admin">
+<img alt="" src="assets/gen/avatar-1.svg"/>
+</span> DemoPlayer <span class="wallet" title="钱包余额">¥46.60</span> ▾</button>
+<div class="dropdown_menu right">
+<a href="profile-demo.html">查看我的个人资料</a>
+<a href="wallet.html">钱包余额：<b>¥46.60</b></a>
+<a href="recharge.html">充值</a>
+<a href="points-shop.html">点数商店</a>
+<a href="wallet.html">点数：<b>13,050 点</b></a>
+<a href="profile-edit.html">编辑个人资料</a>
+<a href="admin.html">管理控制台</a>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button>注销：<span>demo</span></button></form>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="store_nav_area">
+<div class="store_nav">
+<div class="tab dropdown"><span class="dropdown_trigger">浏览 ▾</span>
+<div class="dropdown_menu nav_flyout">
+<div class="col"><h5>推荐</h5>
+<a href="search.html">热销商品</a>
+<a href="search.html">新品</a>
+<a href="search-specials.html">特别优惠</a>
+<a href="search.html">游戏</a>
+<a href="search-software.html">软件</a>
+<a href="search.html">好评游戏</a></div>
+<div class="col"><h5>按类型浏览</h5>
+<a href="search-tag-action.html">动作</a><a href="search-tag-rpg.html">角色扮演</a><a href="search-tag-strategy.html">策略</a><a href="search-tag-simulation.html">模拟</a><a href="search-tag-survival.html">生存</a><a href="search-tag-horror.html">恐怖</a><a href="search-tag-racing.html">竞速</a><a href="search-tag-sports.html">体育</a><a href="search-tag-puzzle.html">解谜</a><a href="search-tag-indie.html">独立</a><a href="search-tag-scifi.html">科幻</a><a href="search-tag-casual.html">休闲</a></div>
+</div>
+</div>
+<div class="tab dropdown"><span class="dropdown_trigger">推荐 ▾</span>
+<div class="dropdown_menu"><a href="index.html#home_tabs">新品与热门</a><a href="index.html#specials">折扣与活动</a><a href="index.html#recommended">为你推荐</a></div>
+</div>
+<div class="tab dropdown"><span class="dropdown_trigger">类别 ▾</span>
+<div class="dropdown_menu nav_flyout narrow"><div class="col grid"><a href="search-tag-action.html">动作</a><a href="search-tag-rpg.html">角色扮演</a><a href="search-tag-strategy.html">策略</a><a href="search-tag-simulation.html">模拟</a><a href="search-tag-survival.html">生存</a><a href="search-tag-horror.html">恐怖</a><a href="search-tag-racing.html">竞速</a><a href="search-tag-sports.html">体育</a><a href="search-tag-puzzle.html">解谜</a><a href="search-tag-indie.html">独立</a><a href="search-tag-scifi.html">科幻</a><a href="search-tag-casual.html">休闲</a></div></div>
+</div>
+<a class="tab" href="search.html">新品</a>
+<a class="tab" href="search-specials.html">特别栏目</a>
+<a class="tab" href="points-shop.html">点数商店</a>
+<form action="#" autocomplete="off" class="searchbox" method="get" onsubmit="return false">
+<input id="store_nav_search_term" name="term" placeholder="搜索商店" value=""/>
+<button aria-label="搜索"><svg height="16" viewbox="0 0 16 16" width="16"><circle cx="6.5" cy="6.5" fill="none" r="5" stroke="#fff" stroke-width="2"></circle><path d="M10.5 10.5L15 15" stroke="#fff" stroke-width="2"></path></svg></button>
+<div class="search_suggestions" id="search_suggestions"></div>
+</form>
+<div class="cart_status">
+<a class="wishlist_link" href="wishlist.html">愿望单 (4)</a>
+</div>
+</div>
+</div>
+<div id="flash_area">
+</div>
+<main id="page">
+<div class="page_header">
+<h1>全部游戏</h1>
+<p>找到 1 款游戏</p>
+</div>
+<div class="search_container">
+<div class="search_sidebar">
+<form action="#" id="search_form" method="get" onsubmit="return false">
+<fieldset>
+<legend>筛选</legend>
+<input name="term" placeholder="游戏名称" type="text" value=""/>
+<label>排序</label>
+<select name="sort" onchange="this.form.submit()">
+<option selected="" value="relevance">相关度</option>
+<option value="released">发行日期</option>
+<option value="name">名称</option>
+<option value="price_asc">价格从低到高</option>
+<option value="price_desc">价格从高到低</option>
+<option value="reviews">用户评测</option>
+</select>
+<label>标签</label>
+<select name="tags" onchange="this.form.submit()">
+<option value="">全部</option>
+<option value="休闲">休闲</option>
+<option value="体育">体育</option>
+<option value="动作">动作</option>
+<option value="开发">开发</option>
+<option value="恐怖">恐怖</option>
+<option value="模拟">模拟</option>
+<option value="独立">独立</option>
+<option value="生存">生存</option>
+<option value="科幻">科幻</option>
+<option value="竞速">竞速</option>
+<option value="策略">策略</option>
+<option value="角色扮演">角色扮演</option>
+<option value="解谜">解谜</option>
+<option value="软件">软件</option>
+</select>
+<label>类型</label>
+<select name="kind" onchange="this.form.submit()">
+<option value="">全部</option>
+<option value="game">游戏</option>
+<option selected="" value="software">软件</option>
+</select>
+<label><input name="specials" onchange="this.form.submit()" type="checkbox" value="1"/>特惠</label>
+<label><input name="hide_owned" onchange="this.form.submit()" type="checkbox" value="1"/>隐藏已拥有</label>
+<button class="btn_blue" type="submit">应用</button>
+</fieldset>
+</form>
+</div>
+<div class="search_results">
+<div class="results_grid">
+<div class="search_result_item">
+<a href="app-11.html">
+<img alt="Threstore Studio 工具集" src="assets/gen/g11-header.svg"/>
+</a>
+<div class="result_info">
+<h3><a href="app-11.html">Threstore Studio 工具集</a></h3>
+<p class="result_desc">打包、上传、管理版本的一站式桌面工具。</p>
+<div class="result_meta">
+<span class="review_positive">特别好评</span>
+<span>2026 年 4 月 10 日</span>
+</div>
+<div class="result_tags">
+<span class="tag">软件</span><span class="tag">开发</span>
+</div>
+<div class="result_actions">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+<div class="result_btns">
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_white">获取软件</button></form>
+<button class="btn_grey wish_toggle" data-gid="11" type="button">
+<span class="on">✔ 已在愿望单中</span><span class="off">添加至您的愿望单</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer id="footer">
+<div class="footer_content">
+<div class="footer_top">
+<div class="footer_logo"><img alt="Threstore" class="footer_logo_img" src="static/images/logo_horizontal.png"/></div>
+<div class="footer_text">
+<p>© 2026 Threstore。YOUR RESOURCE. YOUR HUB.</p>
+</div>
+<div class="footer_links">
+<div><h6>Threstore</h6><a href="about.html">关于 Threstore</a><a href="community.html">社区</a><a href="support.html">客服</a><a href="partner.html">开发者门户</a></div>
+<div><h6>商店</h6><a href="search.html">全部作品</a><a href="search-software.html">软件</a><a href="points-shop.html">点数商店</a></div>
+<div><h6>账户</h6><a href="library.html">我的库</a><a href="wallet.html">钱包</a><a href="wishlist.html">愿望单</a></div>
+</div>
+</div>
+</div>
+</footer>
+<script src="static/js/store.js?v=2"></script>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

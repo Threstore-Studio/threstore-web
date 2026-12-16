@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>欢迎来到 Threstore</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/images/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="static/css/store.css?v=28" rel="stylesheet"/>
+<link href="static/css/mono-ui.css?v=2" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=3" rel="stylesheet"/>
+<style id="site-theme"></style>
+<!--[if IE]><link rel="stylesheet" href="static/css/store.ie.css?v=18"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="store home">
+<div id="global_header">
+<div class="content">
+<a class="logo" href="index.html">
+<img alt="Threstore" class="logo_img" src="static/images/logo_horizontal.png"/>
+</a>
+<nav class="supernav">
+<a class="active" href="index.html">商店</a>
+<a class="" href="community.html">社区</a>
+<a class="" href="library.html">库</a>
+<a class="" href="orders.html">订单</a>
+<a class="" href="friends.html">好友<span class="nav_badge">1</span></a>
+<a class="" href="chat.html">聊天</a>
+<a class="" href="about.html">关于</a>
+<a class="" href="support.html">客服</a>
+</nav>
+<div id="global_actions">
+<a class="install_btn" href="https://github.com/Threstore-Studio/Threstore-App/releases/latest"><svg height="14" viewbox="0 0 16 16" width="14"><path d="M7 1h2v8l3-3 1.4 1.4L8 12.8 2.6 7.4 4 6l3 3z M2 14h12v2H2z" fill="currentColor"></path></svg>安装 Threstore</a>
+<div class="inbox_widget" id="inbox_widget">
+<button aria-label="通知中心" class="inbox_bell" id="inbox_bell" title="通知中心" type="button">
+<svg aria-hidden="true" height="18" viewbox="0 0 20 20" width="18"><path d="M10 2a5 5 0 0 0-5 5v3.2c0 .6-.2 1.1-.6 1.5L3 13.5V15h14v-1.5l-1.4-1.8c-.4-.4-.6-.9-.6-1.5V7a5 5 0 0 0-5-5zm0 16a2.2 2.2 0 0 0 2.2-2H7.8A2.2 2.2 0 0 0 10 18z" fill="currentColor"></path></svg>
+<span class="inbox_badge hidden" id="inbox_badge">0</span>
+</button>
+<div class="inbox_panel" hidden="" id="inbox_panel">
+<div class="inbox_tabs">
+<button class="inbox_tab on" data-tab="events" type="button">消息 <span class="inbox_tab_n" id="inbox_tab_msg_n"></span></button>
+<button class="inbox_tab" data-tab="downloads" type="button">下载 <span class="inbox_tab_n" id="inbox_tab_dl_n"></span></button>
+<button class="inbox_readall" id="inbox_readall" title="全部标为已读" type="button">全部已读</button>
+</div>
+<div class="inbox_list" id="inbox_list"><div class="inbox_loading">加载中…</div></div>
+<a class="inbox_footer" href="chat.html">打开聊天 ›</a>
+</div>
+</div>
+<div class="account_menu dropdown">
+<button class="dropdown_trigger" type="button">
+<span class="avwrap av_nav f_admin">
+<img alt="" src="assets/gen/avatar-1.svg"/>
+</span> DemoPlayer <span class="wallet" title="钱包余额">¥46.60</span> ▾</button>
+<div class="dropdown_menu right">
+<a href="profile-demo.html">查看我的个人资料</a>
+<a href="wallet.html">钱包余额：<b>¥46.60</b></a>
+<a href="recharge.html">充值</a>
+<a href="points-shop.html">点数商店</a>
+<a href="wallet.html">点数：<b>13,050 点</b></a>
+<a href="profile-edit.html">编辑个人资料</a>
+<a href="admin.html">管理控制台</a>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button>注销：<span>demo</span></button></form>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="store_nav_area">
+<div class="store_nav">
+<div class="tab dropdown"><span class="dropdown_trigger">浏览 ▾</span>
+<div class="dropdown_menu nav_flyout">
+<div class="col"><h5>推荐</h5>
+<a href="search.html">热销商品</a>
+<a href="search.html">新品</a>
+<a href="search-specials.html">特别优惠</a>
+<a href="search.html">游戏</a>
+<a href="search-software.html">软件</a>
+<a href="search.html">好评游戏</a></div>
+<div class="col"><h5>按类型浏览</h5>
+<a href="search-tag-action.html">动作</a><a href="search-tag-rpg.html">角色扮演</a><a href="search-tag-strategy.html">策略</a><a href="search-tag-simulation.html">模拟</a><a href="search-tag-survival.html">生存</a><a href="search-tag-horror.html">恐怖</a><a href="search-tag-racing.html">竞速</a><a href="search-tag-sports.html">体育</a><a href="search-tag-puzzle.html">解谜</a><a href="search-tag-indie.html">独立</a><a href="search-tag-scifi.html">科幻</a><a href="search-tag-casual.html">休闲</a></div>
+</div>
+</div>
+<div class="tab dropdown"><span class="dropdown_trigger">推荐 ▾</span>
+<div class="dropdown_menu"><a href="index.html#home_tabs">新品与热门</a><a href="index.html#specials">折扣与活动</a><a href="index.html#recommended">为你推荐</a></div>
+</div>
+<div class="tab dropdown"><span class="dropdown_trigger">类别 ▾</span>
+<div class="dropdown_menu nav_flyout narrow"><div class="col grid"><a href="search-tag-action.html">动作</a><a href="search-tag-rpg.html">角色扮演</a><a href="search-tag-strategy.html">策略</a><a href="search-tag-simulation.html">模拟</a><a href="search-tag-survival.html">生存</a><a href="search-tag-horror.html">恐怖</a><a href="search-tag-racing.html">竞速</a><a href="search-tag-sports.html">体育</a><a href="search-tag-puzzle.html">解谜</a><a href="search-tag-indie.html">独立</a><a href="search-tag-scifi.html">科幻</a><a href="search-tag-casual.html">休闲</a></div></div>
+</div>
+<a class="tab" href="search.html">新品</a>
+<a class="tab" href="search-specials.html">特别栏目</a>
+<a class="tab" href="points-shop.html">点数商店</a>
+<form action="#" autocomplete="off" class="searchbox" method="get" onsubmit="return false">
+<input id="store_nav_search_term" name="term" placeholder="搜索商店" value=""/>
+<button aria-label="搜索"><svg height="16" viewbox="0 0 16 16" width="16"><circle cx="6.5" cy="6.5" fill="none" r="5" stroke="#fff" stroke-width="2"></circle><path d="M10.5 10.5L15 15" stroke="#fff" stroke-width="2"></path></svg></button>
+<div class="search_suggestions" id="search_suggestions"></div>
+</form>
+<div class="cart_status">
+<a class="wishlist_link" href="wishlist.html">愿望单 (4)</a>
+</div>
+</div>
+</div>
+<div id="flash_area">
+</div>
+<main id="page">
+<div class="home_page_content">
+<section class="home_section friends_live">
+<div class="home_title_row"><h2 class="home_title">好友动态</h2><a class="btn_small" href="friends.html">查看好友</a></div>
+<div class="friends_live_row">
+<a class="friend_live_card" href="app-7.html">
+<img alt="" class="fl_avatar" src="assets/gen/avatar-5.svg"/>
+<div class="fl_body">
+<strong>Orion</strong>
+<span>结束了 极速环线</span>
+<em>▶ 极速环线</em>
+</div>
+</a>
+<a class="friend_live_card" href="app-4.html">
+<img alt="" class="fl_avatar" src="assets/gen/avatar-4.svg"/>
+<div class="fl_body">
+<strong>月见</strong>
+<span>开始玩 像素修道院</span>
+<em>▶ 像素修道院</em>
+</div>
+</a>
+<a class="friend_live_card" href="app-8.html">
+<img alt="" class="fl_avatar" src="assets/gen/avatar-3.svg"/>
+<div class="fl_body">
+<strong>PixelCat</strong>
+<span>开始玩 深空农场</span>
+<em>▶ 深空农场</em>
+</div>
+</a>
+<a class="friend_live_card" href="app-1.html">
+<img alt="" class="fl_avatar" src="assets/gen/avatar-2.svg"/>
+<div class="fl_body">
+<strong>Nova</strong>
+<span>开始玩 VOID SIGNAL</span>
+<em>▶ VOID SIGNAL</em>
+</div>
+</a>
+</div>
+</section>
+<section class="home_section">
+<h2 class="home_title">精选和推荐</h2>
+<div class="carousel main_cluster" data-autoplay="6000">
+<button aria-label="上一个" class="arrow left" type="button">‹</button>
+<div class="carousel_viewport"><div class="carousel_track">
+<div class="carousel_page">
+<a class="cluster_capsule" href="app-1.html">
+<div class="cluster_main"><img alt="VOID SIGNAL" data-main="" src="assets/gen/g1-main.svg"/></div>
+<div class="cluster_info">
+<div class="app_name">VOID SIGNAL</div>
+<div class="screenshots">
+<div class="screenshot"><img alt="" data-swap="assets/gen/g1-shot-1.svg" src="assets/gen/g1-shot-1.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g1-shot-2.svg" src="assets/gen/g1-shot-2.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g1-shot-3.svg" src="assets/gen/g1-shot-3.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g1-shot-4.svg" src="assets/gen/g1-shot-4.svg"/></div>
+</div>
+<div class="reason">
+<div class="reason_main">现已推出</div>
+<div class="reason_sub"><span class="review_positive">特别好评</span> (1,366 篇评测)</div>
+<div class="tags"><span>动作</span><span>科幻</span><span>独立</span></div>
+</div>
+<div class="cluster_bottom"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+</div>
+</a>
+</div>
+<div class="carousel_page">
+<a class="cluster_capsule" href="app-12.html">
+<div class="cluster_main"><img alt="回声档案：重制版" data-main="" src="assets/gen/g12-main.svg"/></div>
+<div class="cluster_info">
+<div class="app_name">回声档案：重制版</div>
+<div class="screenshots">
+<div class="screenshot"><img alt="" data-swap="assets/gen/g12-shot-1.svg" src="assets/gen/g12-shot-1.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g12-shot-2.svg" src="assets/gen/g12-shot-2.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g12-shot-3.svg" src="assets/gen/g12-shot-3.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g12-shot-4.svg" src="assets/gen/g12-shot-4.svg"/></div>
+</div>
+<div class="reason">
+<div class="reason_main">现已推出</div>
+<div class="reason_sub"><span class="review_positive">特别好评</span> (1,620 篇评测)</div>
+<div class="tags"><span>动作</span><span>角色扮演</span></div>
+</div>
+<div class="cluster_bottom"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+</div>
+</a>
+</div>
+<div class="carousel_page">
+<a class="cluster_capsule" href="app-2.html">
+<div class="cluster_main"><img alt="潮汐纪元" data-main="" src="assets/gen/g2-main.svg"/></div>
+<div class="cluster_info">
+<div class="app_name">潮汐纪元</div>
+<div class="screenshots">
+<div class="screenshot"><img alt="" data-swap="assets/gen/g2-shot-1.svg" src="assets/gen/g2-shot-1.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g2-shot-2.svg" src="assets/gen/g2-shot-2.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g2-shot-3.svg" src="assets/gen/g2-shot-3.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g2-shot-4.svg" src="assets/gen/g2-shot-4.svg"/></div>
+</div>
+<div class="reason">
+<div class="reason_main">现已推出</div>
+<div class="reason_sub"><span class="review_positive">特别好评</span> (910 篇评测)</div>
+<div class="tags"><span>策略</span><span>模拟</span></div>
+</div>
+<div class="cluster_bottom"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+</div>
+</a>
+</div>
+<div class="carousel_page">
+<a class="cluster_capsule" href="app-3.html">
+<div class="cluster_main"><img alt="余烬列车" data-main="" src="assets/gen/g3-main.svg"/></div>
+<div class="cluster_info">
+<div class="app_name">余烬列车</div>
+<div class="screenshots">
+<div class="screenshot"><img alt="" data-swap="assets/gen/g3-shot-1.svg" src="assets/gen/g3-shot-1.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g3-shot-2.svg" src="assets/gen/g3-shot-2.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g3-shot-3.svg" src="assets/gen/g3-shot-3.svg"/></div><div class="screenshot"><img alt="" data-swap="assets/gen/g3-shot-4.svg" src="assets/gen/g3-shot-4.svg"/></div>
+</div>
+<div class="reason">
+<div class="reason_main">现已推出</div>
+<div class="reason_sub"><span class="review_positive">特别好评</span> (855 篇评测)</div>
+<div class="tags"><span>生存</span><span>动作</span></div>
+</div>
+<div class="cluster_bottom"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span>
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+</div>
+</a>
+</div>
+</div></div>
+<button aria-label="下一个" class="arrow right" type="button">›</button>
+<div class="carousel_dots"><span></span><span></span><span></span><span></span></div>
+</div>
+</section>
+<section class="home_section" id="recommended">
+<h2 class="home_title">根据您玩过的游戏推荐</h2>
+<div class="grid4"><a class="capsule" data-hover="12" href="app-12.html">
+<img alt="回声档案：重制版" loading="lazy" src="assets/gen/g12-header.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="5" href="app-5.html">
+<img alt="夜行档案" loading="lazy" src="assets/gen/g5-header.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="6" href="app-6.html">
+<img alt="星港物流" loading="lazy" src="assets/gen/g6-header.svg"/>
+<div class="capsule_price">
+<div class="price_block"><div class="prices"><div class="final">¥26.00</div></div></div>
+</div>
+</a><a class="capsule" data-hover="7" href="app-7.html">
+<img alt="极速环线" loading="lazy" src="assets/gen/g7-header.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+</a></div>
+</section>
+<section class="home_section top_sellers">
+<div class="home_title_row"><h2 class="home_title">热销榜 <span class="badge">TOP 10</span></h2><a class="btn_small" href="search.html">全部</a></div>
+<div class="top_sell_row">
+<a class="top_sell_card" href="app-8.html">
+<span class="ts_rank">1</span>
+<img alt="深空农场" loading="lazy" src="assets/gen/g8-capsule.svg"/>
+<span class="ts_name">深空农场</span>
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</a>
+<a class="top_sell_card" href="app-1.html">
+<span class="ts_rank">2</span>
+<img alt="VOID SIGNAL" loading="lazy" src="assets/gen/g1-capsule.svg"/>
+<span class="ts_name">VOID SIGNAL</span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</a>
+<a class="top_sell_card" href="app-4.html">
+<span class="ts_rank">3</span>
+<img alt="像素修道院" loading="lazy" src="assets/gen/g4-capsule.svg"/>
+<span class="ts_name">像素修道院</span>
+<div class="price_block"><div class="prices"><div class="final">¥18.00</div></div></div>
+</a>
+<a class="top_sell_card" href="app-12.html">
+<span class="ts_rank">4</span>
+<img alt="回声档案：重制版" loading="lazy" src="assets/gen/g12-capsule.svg"/>
+<span class="ts_name">回声档案：重制版</span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</a>
+<a class="top_sell_card" href="app-2.html">
+<span class="ts_rank">5</span>
+<img alt="潮汐纪元" loading="lazy" src="assets/gen/g2-capsule.svg"/>
+<span class="ts_name">潮汐纪元</span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</a>
+<a class="top_sell_card" href="app-3.html">
+<span class="ts_rank">6</span>
+<img alt="余烬列车" loading="lazy" src="assets/gen/g3-capsule.svg"/>
+<span class="ts_name">余烬列车</span>
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</a>
+<a class="top_sell_card" href="app-5.html">
+<span class="ts_rank">7</span>
+<img alt="夜行档案" loading="lazy" src="assets/gen/g5-capsule.svg"/>
+<span class="ts_name">夜行档案</span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</a>
+<a class="top_sell_card" href="app-7.html">
+<span class="ts_rank">8</span>
+<img alt="极速环线" loading="lazy" src="assets/gen/g7-capsule.svg"/>
+<span class="ts_name">极速环线</span>
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</a>
+<a class="top_sell_card" href="app-6.html">
+<span class="ts_rank">9</span>
+<img alt="星港物流" loading="lazy" src="assets/gen/g6-capsule.svg"/>
+<span class="ts_name">星港物流</span>
+<div class="price_block"><div class="prices"><div class="final">¥26.00</div></div></div>
+</a>
+<a class="top_sell_card" href="app-11.html">
+<span class="ts_rank">10</span>
+<img alt="Threstore Studio 工具集" loading="lazy" src="assets/gen/g11-capsule.svg"/>
+<span class="ts_name">Threstore Studio 工具集</span>
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</a>
+</div>
+</section>
+<a class="event_banner" href="points-shop.html">
+<div class="event_title">Threstore 点数季</div>
+<div class="event_sub">游戏和软件免费获取，点数只用来兑换个人资料背景、边框和表情</div>
+</a>
+<section class="home_section flash_deals">
+<div class="home_title_row"><h2 class="home_title">限时优惠 <span class="badge">倒计时</span></h2></div>
+<div class="flash_deal_row">
+<a class="flash_deal_card" href="app-5.html">
+<img alt="夜行档案" loading="lazy" src="assets/gen/g5-header.svg"/>
+<div class="fd_body">
+<div class="fd_title">夜行特惠</div>
+<div class="fd_game">夜行档案</div>
+<div class="fd_blurb">凌晨三点，档案馆的灯又自己亮了。限时 7 折。</div>
+<div class="fd_meta">
+<span class="fd_discount">-30%</span>
+<span class="fd_timer">⏱ 剩余 20 天</span>
+</div>
+</div>
+</a>
+<a class="flash_deal_card" href="app-1.html">
+<img alt="VOID SIGNAL" loading="lazy" src="assets/gen/g1-header.svg"/>
+<div class="fd_body">
+<div class="fd_title">冬季特卖</div>
+<div class="fd_game">VOID SIGNAL</div>
+<div class="fd_blurb">在废弃空间站里追一段失真信号，冬季特卖 8 折。</div>
+<div class="fd_meta">
+<span class="fd_discount">-20%</span>
+<span class="fd_timer">⏱ 剩余 25 天</span>
+</div>
+</div>
+</a>
+<a class="flash_deal_card" href="app-12.html">
+<img alt="回声档案：重制版" loading="lazy" src="assets/gen/g12-header.svg"/>
+<div class="fd_body">
+<div class="fd_title">重制版首发</div>
+<div class="fd_game">回声档案：重制版</div>
+<div class="fd_blurb">经典动作角色扮演完全重制，首发半价。</div>
+<div class="fd_meta">
+<span class="fd_discount">-50%</span>
+<span class="fd_timer">⏱ 剩余 30 天</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+<section class="home_section" id="points_home">
+<div class="home_title_row"><h2 class="home_title">点数商店</h2><a class="btn_small" href="points-shop.html">查看全部</a></div>
+<div class="points_home_grid">
+<a class="point_card" href="points-shop.html">
+<img alt="银" src="static/images/token/tx/tx_1.png"/>
+<div class="point_card_body">
+<div class="point_card_name">银</div>
+<div class="point_card_cost">0 点</div>
+</div>
+</a>
+<a class="point_card" href="points-shop.html">
+<img alt="岚" src="static/images/token/tx/tx_2.png"/>
+<div class="point_card_body">
+<div class="point_card_name">岚</div>
+<div class="point_card_cost">200 点</div>
+</div>
+</a>
+<a class="point_card" href="points-shop.html">
+<img alt="雾岭" src="static/images/token/zybg/zybg_1.png"/>
+<div class="point_card_body">
+<div class="point_card_name">雾岭</div>
+<div class="point_card_cost">0 点</div>
+</div>
+</a>
+<a class="point_card" href="points-shop.html">
+<img alt="沙丘" src="static/images/token/zybg/zybg_2.png"/>
+<div class="point_card_body">
+<div class="point_card_name">沙丘</div>
+<div class="point_card_cost">500 点</div>
+</div>
+</a>
+</div>
+</section>
+<section class="home_section" id="specials">
+<div class="home_title_row"><h2 class="home_title">折扣与活动</h2><a class="btn_small" href="search-specials.html">查看更多</a></div>
+<div class="carousel specials_carousel">
+<button class="arrow left" type="button">‹</button>
+<div class="carousel_viewport"><div class="carousel_track">
+<div class="carousel_page"><div class="specials_grid">
+<a class="special_capsule" data-hover="12" href="app-12.html">
+<div class="special_label">今日特惠</div>
+<img alt="回声档案：重制版" loading="lazy" src="assets/gen/g12-header.svg"/>
+<div class="special_bottom">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+</a>
+<a class="special_capsule" data-hover="5" href="app-5.html">
+<div class="special_label">周间特惠</div>
+<img alt="夜行档案" loading="lazy" src="assets/gen/g5-header.svg"/>
+<div class="special_bottom">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+</a>
+<a class="special_capsule" data-hover="7" href="app-7.html">
+<div class="special_label">今日特惠</div>
+<img alt="极速环线" loading="lazy" src="assets/gen/g7-header.svg"/>
+<div class="special_bottom">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+</a>
+<a class="special_capsule" data-hover="1" href="app-1.html">
+<div class="special_label">周间特惠</div>
+<img alt="VOID SIGNAL" loading="lazy" src="assets/gen/g1-header.svg"/>
+<div class="special_bottom">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+</a>
+</div></div>
+<div class="carousel_page"><div class="specials_grid">
+<a class="special_capsule" data-hover="2" href="app-2.html">
+<div class="special_label">今日特惠</div>
+<img alt="潮汐纪元" loading="lazy" src="assets/gen/g2-header.svg"/>
+<div class="special_bottom">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+</a>
+</div></div>
+</div></div>
+<button class="arrow right" type="button">›</button>
+<div class="carousel_dots"><span></span><span></span></div>
+</div>
+</section>
+<section class="home_section tag_sections">
+<div class="tag_section">
+<h2 class="home_title">动作 游戏<span class="subtitle">精选标签</span></h2>
+<div class="tag_grid"><a class="capsule" data-hover="1" href="app-1.html">
+<img alt="VOID SIGNAL" loading="lazy" src="assets/gen/g1-header.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="12" href="app-12.html">
+<img alt="回声档案：重制版" loading="lazy" src="assets/gen/g12-header.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="3" href="app-3.html">
+<img alt="余烬列车" loading="lazy" src="assets/gen/g3-header.svg"/>
+<div class="capsule_price">
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+</a></div>
+<div class="right"><a class="btn_small" href="search-tag-action.html">查看更多</a></div>
+</div>
+<div class="tag_section">
+<h2 class="home_title">生存 游戏<span class="subtitle">精选标签</span></h2>
+<div class="tag_grid"><a class="capsule" data-hover="8" href="app-8.html">
+<img alt="深空农场" loading="lazy" src="assets/gen/g8-header.svg"/>
+<div class="capsule_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+</a><a class="capsule" data-hover="3" href="app-3.html">
+<img alt="余烬列车" loading="lazy" src="assets/gen/g3-header.svg"/>
+<div class="capsule_price">
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+</a></div>
+<div class="right"><a class="btn_small" href="search-tag-survival.html">查看更多</a></div>
+</div>
+</section>
+<section class="home_section">
+<div class="home_title_row"><h2 class="home_title">最热新品榜单 <span class="badge">本月</span></h2><a class="btn_small" href="search.html">查看更多</a></div>
+<div class="carousel newrel_carousel">
+<button class="arrow left" type="button">‹</button>
+<div class="carousel_viewport"><div class="carousel_track">
+<div class="carousel_page"><div class="grid4"><a class="capsule" data-hover="5" href="app-5.html">
+<img alt="夜行档案" loading="lazy" src="assets/gen/g5-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="12" href="app-12.html">
+<img alt="回声档案：重制版" loading="lazy" src="assets/gen/g12-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="3" href="app-3.html">
+<img alt="余烬列车" loading="lazy" src="assets/gen/g3-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+</a><a class="capsule" data-hover="7" href="app-7.html">
+<img alt="极速环线" loading="lazy" src="assets/gen/g7-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+</a></div></div><div class="carousel_page"><div class="grid4"><a class="capsule" data-hover="11" href="app-11.html">
+<img alt="Threstore Studio 工具集" loading="lazy" src="assets/gen/g11-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+</a><a class="capsule" data-hover="1" href="app-1.html">
+<img alt="VOID SIGNAL" loading="lazy" src="assets/gen/g1-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+</a><a class="capsule" data-hover="6" href="app-6.html">
+<img alt="星港物流" loading="lazy" src="assets/gen/g6-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block"><div class="prices"><div class="final">¥26.00</div></div></div>
+</div>
+</a><a class="capsule" data-hover="2" href="app-2.html">
+<img alt="潮汐纪元" loading="lazy" src="assets/gen/g2-vertical.svg"/>
+<div class="capsule_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+</a></div></div>
+</div></div>
+<button class="arrow right" type="button">›</button>
+<div class="carousel_dots"><span></span><span></span></div>
+</div>
+</section>
+<section class="home_section" id="home_tabs">
+<div class="tabs_header">
+<button class="home_tab active" data-tab="new" type="button">新品与热门商品</button><button class="home_tab" data-tab="top" type="button">热销商品</button><button class="home_tab" data-tab="soon" type="button">即将推出</button><button class="home_tab" data-tab="specials" type="button">优惠</button><button class="home_tab" data-tab="free" type="button">全部免费</button>
+</div>
+<div class="tabs_body">
+<div class="tab_lists">
+<div class="tab_content active" id="tab_new">
+<a class="tab_item" data-preview="5" href="app-5.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g5-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">夜行档案</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">恐怖, 解谜</span></div>
+<div class="tab_item_date">发行日期：2026 年 10 月 31 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="夜行档案" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g5-shot-1.svg,assets/gen/g5-shot-2.svg,assets/gen/g5-shot-3.svg,assets/gen/g5-shot-4.svg" data-tags="恐怖,解谜" data-total="600" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="12" href="app-12.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g12-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">回声档案：重制版</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 角色扮演</span></div>
+<div class="tab_item_date">发行日期：2026 年 9 月 9 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="回声档案：重制版" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g12-shot-1.svg,assets/gen/g12-shot-2.svg,assets/gen/g12-shot-3.svg,assets/gen/g12-shot-4.svg" data-tags="动作,角色扮演" data-total="1620" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="3" href="app-3.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g3-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">余烬列车</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">生存, 动作</span></div>
+<div class="tab_item_date">发行日期：2026 年 6 月 20 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+<div class="preview_data" data-name="余烬列车" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g3-shot-1.svg,assets/gen/g3-shot-2.svg,assets/gen/g3-shot-3.svg,assets/gen/g3-shot-4.svg" data-tags="生存,动作" data-total="855" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="7" href="app-7.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g7-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">极速环线</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">竞速, 体育</span></div>
+<div class="tab_item_date">发行日期：2026 年 5 月 18 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="极速环线" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g7-shot-1.svg,assets/gen/g7-shot-2.svg,assets/gen/g7-shot-3.svg,assets/gen/g7-shot-4.svg" data-tags="竞速,体育" data-total="456" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="11" href="app-11.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g11-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">Threstore Studio 工具集</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">软件, 开发</span></div>
+<div class="tab_item_date">发行日期：2026 年 4 月 10 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+<div class="preview_data" data-name="Threstore Studio 工具集" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g11-shot-1.svg,assets/gen/g11-shot-2.svg,assets/gen/g11-shot-3.svg,assets/gen/g11-shot-4.svg" data-tags="软件,开发" data-total="192" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="1" href="app-1.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g1-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">VOID SIGNAL</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 科幻, 独立</span></div>
+<div class="tab_item_date">发行日期：2026 年 3 月 12 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="VOID SIGNAL" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g1-shot-1.svg,assets/gen/g1-shot-2.svg,assets/gen/g1-shot-3.svg,assets/gen/g1-shot-4.svg" data-tags="动作,科幻,独立" data-total="1366" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="6" href="app-6.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g6-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">星港物流</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">模拟, 休闲</span></div>
+<div class="tab_item_date">发行日期：2026 年 2 月 2 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥26.00</div></div></div>
+</div>
+<div class="preview_data" data-name="星港物流" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g6-shot-1.svg,assets/gen/g6-shot-2.svg,assets/gen/g6-shot-3.svg,assets/gen/g6-shot-4.svg" data-tags="模拟,休闲" data-total="370" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="2" href="app-2.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g2-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">潮汐纪元</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">策略, 模拟</span></div>
+<div class="tab_item_date">发行日期：2025 年 11 月 8 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="潮汐纪元" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g2-shot-1.svg,assets/gen/g2-shot-2.svg,assets/gen/g2-shot-3.svg,assets/gen/g2-shot-4.svg" data-tags="策略,模拟" data-total="910" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="4" href="app-4.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g4-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">像素修道院</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">独立, 解谜</span></div>
+<div class="tab_item_date">发行日期：2025 年 8 月 15 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥18.00</div></div></div>
+</div>
+<div class="preview_data" data-name="像素修道院" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g4-shot-1.svg,assets/gen/g4-shot-2.svg,assets/gen/g4-shot-3.svg,assets/gen/g4-shot-4.svg" data-tags="独立,解谜" data-total="1080" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="8" href="app-8.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g8-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">深空农场</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">模拟, 生存, 独立</span></div>
+<div class="tab_item_date">发行日期：2025 年 6 月 1 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+<div class="preview_data" data-name="深空农场" data-review="好评如潮" data-review-class="positive" data-shots="assets/gen/g8-shot-1.svg,assets/gen/g8-shot-2.svg,assets/gen/g8-shot-3.svg,assets/gen/g8-shot-4.svg" data-tags="模拟,生存,独立" data-total="2210" hidden=""></div>
+</a>
+<div class="tab_see_more">查看更多：<a class="btn_small" href="search.html">新品与热门商品</a></div>
+</div>
+<div class="tab_content" id="tab_top">
+<a class="tab_item" data-preview="8" href="app-8.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g8-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">深空农场</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">模拟, 生存, 独立</span></div>
+<div class="tab_item_date">发行日期：2025 年 6 月 1 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+<div class="preview_data" data-name="深空农场" data-review="好评如潮" data-review-class="positive" data-shots="assets/gen/g8-shot-1.svg,assets/gen/g8-shot-2.svg,assets/gen/g8-shot-3.svg,assets/gen/g8-shot-4.svg" data-tags="模拟,生存,独立" data-total="2210" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="1" href="app-1.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g1-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">VOID SIGNAL</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 科幻, 独立</span></div>
+<div class="tab_item_date">发行日期：2026 年 3 月 12 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="VOID SIGNAL" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g1-shot-1.svg,assets/gen/g1-shot-2.svg,assets/gen/g1-shot-3.svg,assets/gen/g1-shot-4.svg" data-tags="动作,科幻,独立" data-total="1366" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="4" href="app-4.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g4-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">像素修道院</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">独立, 解谜</span></div>
+<div class="tab_item_date">发行日期：2025 年 8 月 15 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥18.00</div></div></div>
+</div>
+<div class="preview_data" data-name="像素修道院" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g4-shot-1.svg,assets/gen/g4-shot-2.svg,assets/gen/g4-shot-3.svg,assets/gen/g4-shot-4.svg" data-tags="独立,解谜" data-total="1080" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="12" href="app-12.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g12-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">回声档案：重制版</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 角色扮演</span></div>
+<div class="tab_item_date">发行日期：2026 年 9 月 9 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="回声档案：重制版" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g12-shot-1.svg,assets/gen/g12-shot-2.svg,assets/gen/g12-shot-3.svg,assets/gen/g12-shot-4.svg" data-tags="动作,角色扮演" data-total="1620" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="2" href="app-2.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g2-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">潮汐纪元</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">策略, 模拟</span></div>
+<div class="tab_item_date">发行日期：2025 年 11 月 8 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="潮汐纪元" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g2-shot-1.svg,assets/gen/g2-shot-2.svg,assets/gen/g2-shot-3.svg,assets/gen/g2-shot-4.svg" data-tags="策略,模拟" data-total="910" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="3" href="app-3.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g3-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">余烬列车</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">生存, 动作</span></div>
+<div class="tab_item_date">发行日期：2026 年 6 月 20 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+<div class="preview_data" data-name="余烬列车" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g3-shot-1.svg,assets/gen/g3-shot-2.svg,assets/gen/g3-shot-3.svg,assets/gen/g3-shot-4.svg" data-tags="生存,动作" data-total="855" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="5" href="app-5.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g5-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">夜行档案</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">恐怖, 解谜</span></div>
+<div class="tab_item_date">发行日期：2026 年 10 月 31 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="夜行档案" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g5-shot-1.svg,assets/gen/g5-shot-2.svg,assets/gen/g5-shot-3.svg,assets/gen/g5-shot-4.svg" data-tags="恐怖,解谜" data-total="600" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="7" href="app-7.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g7-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">极速环线</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">竞速, 体育</span></div>
+<div class="tab_item_date">发行日期：2026 年 5 月 18 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="极速环线" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g7-shot-1.svg,assets/gen/g7-shot-2.svg,assets/gen/g7-shot-3.svg,assets/gen/g7-shot-4.svg" data-tags="竞速,体育" data-total="456" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="6" href="app-6.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g6-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">星港物流</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">模拟, 休闲</span></div>
+<div class="tab_item_date">发行日期：2026 年 2 月 2 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥26.00</div></div></div>
+</div>
+<div class="preview_data" data-name="星港物流" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g6-shot-1.svg,assets/gen/g6-shot-2.svg,assets/gen/g6-shot-3.svg,assets/gen/g6-shot-4.svg" data-tags="模拟,休闲" data-total="370" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="11" href="app-11.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g11-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">Threstore Studio 工具集</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">软件, 开发</span></div>
+<div class="tab_item_date">发行日期：2026 年 4 月 10 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+<div class="preview_data" data-name="Threstore Studio 工具集" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g11-shot-1.svg,assets/gen/g11-shot-2.svg,assets/gen/g11-shot-3.svg,assets/gen/g11-shot-4.svg" data-tags="软件,开发" data-total="192" hidden=""></div>
+</a>
+<div class="tab_see_more">查看更多：<a class="btn_small" href="search.html">热销商品</a></div>
+</div>
+<div class="tab_content" id="tab_soon">
+<a class="tab_item" data-preview="9" href="app-9.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g9-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">纸境旅人</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">休闲, 独立</span></div>
+<div class="tab_item_date">预计发行：2027 年 3 月 1 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block soon"><div class="prices"><div class="final">即将推出</div></div></div>
+</div>
+<div class="preview_data" data-name="纸境旅人" data-review="无用户评测" data-review-class="none" data-shots="assets/gen/g9-shot-1.svg,assets/gen/g9-shot-2.svg,assets/gen/g9-shot-3.svg,assets/gen/g9-shot-4.svg" data-tags="休闲,独立" data-total="0" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="10" href="app-10.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g10-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">量子棋局</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">策略, 解谜</span></div>
+<div class="tab_item_date">预计发行：2027 年 6 月 18 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block soon"><div class="prices"><div class="final">即将推出</div></div></div>
+</div>
+<div class="preview_data" data-name="量子棋局" data-review="无用户评测" data-review-class="none" data-shots="assets/gen/g10-shot-1.svg,assets/gen/g10-shot-2.svg,assets/gen/g10-shot-3.svg,assets/gen/g10-shot-4.svg" data-tags="策略,解谜" data-total="0" hidden=""></div>
+</a>
+<div class="tab_see_more">查看更多：<a class="btn_small" href="search.html">即将推出</a></div>
+</div>
+<div class="tab_content" id="tab_specials">
+<a class="tab_item" data-preview="1" href="app-1.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g1-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">VOID SIGNAL</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 科幻, 独立</span></div>
+<div class="tab_item_date">发行日期：2026 年 3 月 12 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="VOID SIGNAL" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g1-shot-1.svg,assets/gen/g1-shot-2.svg,assets/gen/g1-shot-3.svg,assets/gen/g1-shot-4.svg" data-tags="动作,科幻,独立" data-total="1366" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="12" href="app-12.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g12-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">回声档案：重制版</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 角色扮演</span></div>
+<div class="tab_item_date">发行日期：2026 年 9 月 9 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="回声档案：重制版" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g12-shot-1.svg,assets/gen/g12-shot-2.svg,assets/gen/g12-shot-3.svg,assets/gen/g12-shot-4.svg" data-tags="动作,角色扮演" data-total="1620" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="2" href="app-2.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g2-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">潮汐纪元</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">策略, 模拟</span></div>
+<div class="tab_item_date">发行日期：2025 年 11 月 8 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="潮汐纪元" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g2-shot-1.svg,assets/gen/g2-shot-2.svg,assets/gen/g2-shot-3.svg,assets/gen/g2-shot-4.svg" data-tags="策略,模拟" data-total="910" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="5" href="app-5.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g5-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">夜行档案</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">恐怖, 解谜</span></div>
+<div class="tab_item_date">发行日期：2026 年 10 月 31 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="夜行档案" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g5-shot-1.svg,assets/gen/g5-shot-2.svg,assets/gen/g5-shot-3.svg,assets/gen/g5-shot-4.svg" data-tags="恐怖,解谜" data-total="600" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="7" href="app-7.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g7-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">极速环线</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">竞速, 体育</span></div>
+<div class="tab_item_date">发行日期：2026 年 5 月 18 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="极速环线" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g7-shot-1.svg,assets/gen/g7-shot-2.svg,assets/gen/g7-shot-3.svg,assets/gen/g7-shot-4.svg" data-tags="竞速,体育" data-total="456" hidden=""></div>
+</a>
+<div class="tab_see_more">查看更多：<a class="btn_small" href="search-specials.html">优惠</a></div>
+</div>
+<div class="tab_content" id="tab_free">
+<a class="tab_item" data-preview="8" href="app-8.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g8-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">深空农场</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">模拟, 生存, 独立</span></div>
+<div class="tab_item_date">发行日期：2025 年 6 月 1 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+<div class="preview_data" data-name="深空农场" data-review="好评如潮" data-review-class="positive" data-shots="assets/gen/g8-shot-1.svg,assets/gen/g8-shot-2.svg,assets/gen/g8-shot-3.svg,assets/gen/g8-shot-4.svg" data-tags="模拟,生存,独立" data-total="2210" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="1" href="app-1.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g1-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">VOID SIGNAL</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 科幻, 独立</span></div>
+<div class="tab_item_date">发行日期：2026 年 3 月 12 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥68.00</div>
+<div class="discount">-20%</div>
+<div class="final">¥54.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="VOID SIGNAL" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g1-shot-1.svg,assets/gen/g1-shot-2.svg,assets/gen/g1-shot-3.svg,assets/gen/g1-shot-4.svg" data-tags="动作,科幻,独立" data-total="1366" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="4" href="app-4.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g4-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">像素修道院</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">独立, 解谜</span></div>
+<div class="tab_item_date">发行日期：2025 年 8 月 15 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥18.00</div></div></div>
+</div>
+<div class="preview_data" data-name="像素修道院" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g4-shot-1.svg,assets/gen/g4-shot-2.svg,assets/gen/g4-shot-3.svg,assets/gen/g4-shot-4.svg" data-tags="独立,解谜" data-total="1080" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="12" href="app-12.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g12-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">回声档案：重制版</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">动作, 角色扮演</span></div>
+<div class="tab_item_date">发行日期：2026 年 9 月 9 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥88.00</div>
+<div class="discount">-50%</div>
+<div class="final">¥44.00</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="回声档案：重制版" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g12-shot-1.svg,assets/gen/g12-shot-2.svg,assets/gen/g12-shot-3.svg,assets/gen/g12-shot-4.svg" data-tags="动作,角色扮演" data-total="1620" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="2" href="app-2.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g2-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">潮汐纪元</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">策略, 模拟</span></div>
+<div class="tab_item_date">发行日期：2025 年 11 月 8 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥98.00</div>
+<div class="discount">-15%</div>
+<div class="final">¥83.30</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="潮汐纪元" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g2-shot-1.svg,assets/gen/g2-shot-2.svg,assets/gen/g2-shot-3.svg,assets/gen/g2-shot-4.svg" data-tags="策略,模拟" data-total="910" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="3" href="app-3.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g3-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">余烬列车</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">生存, 动作</span></div>
+<div class="tab_item_date">发行日期：2026 年 6 月 20 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥49.00</div></div></div>
+</div>
+<div class="preview_data" data-name="余烬列车" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g3-shot-1.svg,assets/gen/g3-shot-2.svg,assets/gen/g3-shot-3.svg,assets/gen/g3-shot-4.svg" data-tags="生存,动作" data-total="855" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="5" href="app-5.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g5-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">夜行档案</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">恐怖, 解谜</span></div>
+<div class="tab_item_date">发行日期：2026 年 10 月 31 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥32.00</div>
+<div class="discount">-30%</div>
+<div class="final">¥22.40</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="夜行档案" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g5-shot-1.svg,assets/gen/g5-shot-2.svg,assets/gen/g5-shot-3.svg,assets/gen/g5-shot-4.svg" data-tags="恐怖,解谜" data-total="600" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="7" href="app-7.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g7-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">极速环线</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">竞速, 体育</span></div>
+<div class="tab_item_date">发行日期：2026 年 5 月 18 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block discounted"><div class="prices">
+<div class="base">¥58.00</div>
+<div class="discount">-25%</div>
+<div class="final">¥43.50</div>
+</div></div>
+</div>
+<div class="preview_data" data-name="极速环线" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g7-shot-1.svg,assets/gen/g7-shot-2.svg,assets/gen/g7-shot-3.svg,assets/gen/g7-shot-4.svg" data-tags="竞速,体育" data-total="456" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="6" href="app-6.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g6-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">星港物流</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">模拟, 休闲</span></div>
+<div class="tab_item_date">发行日期：2026 年 2 月 2 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block"><div class="prices"><div class="final">¥26.00</div></div></div>
+</div>
+<div class="preview_data" data-name="星港物流" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g6-shot-1.svg,assets/gen/g6-shot-2.svg,assets/gen/g6-shot-3.svg,assets/gen/g6-shot-4.svg" data-tags="模拟,休闲" data-total="370" hidden=""></div>
+</a>
+<a class="tab_item" data-preview="11" href="app-11.html">
+<img alt="" class="tab_item_cap" loading="lazy" src="assets/gen/g11-capsule.svg"/>
+<div class="tab_item_content">
+<div class="tab_item_name">Threstore Studio 工具集</div>
+<div class="tab_item_details"><span class="platforms"><span class="platform_img win" title="Windows"></span><span class="platform_img mac" title="macOS"></span></span><span class="tab_item_tags">软件, 开发</span></div>
+<div class="tab_item_date">发行日期：2026 年 4 月 10 日</div>
+</div>
+<div class="tab_item_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+<div class="preview_data" data-name="Threstore Studio 工具集" data-review="特别好评" data-review-class="positive" data-shots="assets/gen/g11-shot-1.svg,assets/gen/g11-shot-2.svg,assets/gen/g11-shot-3.svg,assets/gen/g11-shot-4.svg" data-tags="软件,开发" data-total="192" hidden=""></div>
+</a>
+<div class="tab_see_more">查看更多：<a class="btn_small" href="search.html">全部免费</a></div>
+</div>
+</div>
+<div class="tab_preview" id="tab_preview">
+<h2 class="preview_name"></h2>
+<div class="preview_review">总体用户评测：<span class="preview_review_text"></span></div>
+<div class="preview_tags"></div>
+<div class="preview_shots"></div>
+</div>
+</div>
+</section>
+<section class="home_section">
+<h2 class="home_title">按类别浏览</h2>
+<div class="carousel category_carousel">
+<button class="arrow left" type="button">‹</button>
+<div class="carousel_viewport"><div class="carousel_track">
+<div class="carousel_page"><div class="grid4">
+<a class="category_tile" href="search-tag-action.html" style="background-image:url('assets/gen/tag-0.svg')"><span>动作</span></a>
+<a class="category_tile" href="search-tag-rpg.html" style="background-image:url('assets/gen/tag-280.svg')"><span>角色扮演</span></a>
+<a class="category_tile" href="search-tag-strategy.html" style="background-image:url('assets/gen/tag-210.svg')"><span>策略</span></a>
+<a class="category_tile" href="search-tag-simulation.html" style="background-image:url('assets/gen/tag-120.svg')"><span>模拟</span></a>
+</div></div>
+<div class="carousel_page"><div class="grid4">
+<a class="category_tile" href="search-tag-survival.html" style="background-image:url('assets/gen/tag-20.svg')"><span>生存</span></a>
+<a class="category_tile" href="search-tag-horror.html" style="background-image:url('assets/gen/tag-340.svg')"><span>恐怖</span></a>
+<a class="category_tile" href="search-tag-racing.html" style="background-image:url('assets/gen/tag-40.svg')"><span>竞速</span></a>
+<a class="category_tile" href="search-tag-sports.html" style="background-image:url('assets/gen/tag-160.svg')"><span>体育</span></a>
+</div></div>
+<div class="carousel_page"><div class="grid4">
+<a class="category_tile" href="search-tag-puzzle.html" style="background-image:url('assets/gen/tag-250.svg')"><span>解谜</span></a>
+<a class="category_tile" href="search-tag-indie.html" style="background-image:url('assets/gen/tag-190.svg')"><span>独立</span></a>
+<a class="category_tile" href="search-tag-scifi.html" style="background-image:url('assets/gen/tag-230.svg')"><span>科幻</span></a>
+<a class="category_tile" href="search-tag-casual.html" style="background-image:url('assets/gen/tag-90.svg')"><span>休闲</span></a>
+</div></div>
+</div></div>
+<button class="arrow right" type="button">›</button>
+<div class="carousel_dots"><span></span><span></span><span></span></div>
+</div>
+</section>
+<section class="home_section">
+<div class="home_title_row"><h2 class="home_title">软件</h2><a class="btn_small" href="search-software.html">查看更多</a></div>
+<div class="carousel under_carousel">
+<button class="arrow left" type="button">‹</button>
+<div class="carousel_viewport"><div class="carousel_track">
+<div class="carousel_page"><div class="grid4"><a class="capsule" data-hover="11" href="app-11.html">
+<img alt="Threstore Studio 工具集" loading="lazy" src="assets/gen/g11-header.svg"/>
+<div class="capsule_price">
+<div class="price_block free"><div class="prices"><div class="final">免费</div></div></div>
+</div>
+</a></div></div>
+</div></div>
+<button class="arrow right" type="button">›</button>
+<div class="carousel_dots"><span></span></div>
+</div>
+</section>
+</div>
+<div id="global_hover"><div class="hover_arrow"></div><div class="hover_body"></div></div>
+<div hidden="">
+<div class="game_hover_data" hidden="" id="hover_1">
+<h4>VOID SIGNAL</h4>
+<div class="hover_release">发行于：2026 年 3 月 12 日</div>
+<img alt="" loading="lazy" src="assets/gen/g1-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,366 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>科幻</span><span>独立</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_12">
+<h4>回声档案：重制版</h4>
+<div class="hover_release">发行于：2026 年 9 月 9 日</div>
+<img alt="" loading="lazy" src="assets/gen/g12-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,620 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>角色扮演</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_2">
+<h4>潮汐纪元</h4>
+<div class="hover_release">发行于：2025 年 11 月 8 日</div>
+<img alt="" loading="lazy" src="assets/gen/g2-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(910 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>策略</span><span>模拟</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_3">
+<h4>余烬列车</h4>
+<div class="hover_release">发行于：2026 年 6 月 20 日</div>
+<img alt="" loading="lazy" src="assets/gen/g3-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(855 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>生存</span><span>动作</span></div>
+</div>
+<div class="game_hover_data" hidden="" id="hover_12">
+<h4>回声档案：重制版</h4>
+<div class="hover_release">发行于：2026 年 9 月 9 日</div>
+<img alt="" loading="lazy" src="assets/gen/g12-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,620 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>角色扮演</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_5">
+<h4>夜行档案</h4>
+<div class="hover_release">发行于：2026 年 10 月 31 日</div>
+<img alt="" loading="lazy" src="assets/gen/g5-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(600 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>恐怖</span><span>解谜</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_7">
+<h4>极速环线</h4>
+<div class="hover_release">发行于：2026 年 5 月 18 日</div>
+<img alt="" loading="lazy" src="assets/gen/g7-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(456 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>竞速</span><span>体育</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_1">
+<h4>VOID SIGNAL</h4>
+<div class="hover_release">发行于：2026 年 3 月 12 日</div>
+<img alt="" loading="lazy" src="assets/gen/g1-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,366 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>科幻</span><span>独立</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_2">
+<h4>潮汐纪元</h4>
+<div class="hover_release">发行于：2025 年 11 月 8 日</div>
+<img alt="" loading="lazy" src="assets/gen/g2-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(910 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>策略</span><span>模拟</span></div>
+</div>
+<div class="game_hover_data" hidden="" id="hover_1">
+<h4>VOID SIGNAL</h4>
+<div class="hover_release">发行于：2026 年 3 月 12 日</div>
+<img alt="" loading="lazy" src="assets/gen/g1-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,366 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>科幻</span><span>独立</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_12">
+<h4>回声档案：重制版</h4>
+<div class="hover_release">发行于：2026 年 9 月 9 日</div>
+<img alt="" loading="lazy" src="assets/gen/g12-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,620 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>角色扮演</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_3">
+<h4>余烬列车</h4>
+<div class="hover_release">发行于：2026 年 6 月 20 日</div>
+<img alt="" loading="lazy" src="assets/gen/g3-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(855 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>生存</span><span>动作</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_8">
+<h4>深空农场</h4>
+<div class="hover_release">发行于：2025 年 6 月 1 日</div>
+<img alt="" loading="lazy" src="assets/gen/g8-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">好评如潮</span> <span class="dim">(2,210 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>模拟</span><span>生存</span><span>独立</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_3">
+<h4>余烬列车</h4>
+<div class="hover_release">发行于：2026 年 6 月 20 日</div>
+<img alt="" loading="lazy" src="assets/gen/g3-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(855 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>生存</span><span>动作</span></div>
+</div>
+<div class="game_hover_data" hidden="" id="hover_5">
+<h4>夜行档案</h4>
+<div class="hover_release">发行于：2026 年 10 月 31 日</div>
+<img alt="" loading="lazy" src="assets/gen/g5-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(600 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>恐怖</span><span>解谜</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_12">
+<h4>回声档案：重制版</h4>
+<div class="hover_release">发行于：2026 年 9 月 9 日</div>
+<img alt="" loading="lazy" src="assets/gen/g12-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,620 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>角色扮演</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_3">
+<h4>余烬列车</h4>
+<div class="hover_release">发行于：2026 年 6 月 20 日</div>
+<img alt="" loading="lazy" src="assets/gen/g3-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(855 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>生存</span><span>动作</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_7">
+<h4>极速环线</h4>
+<div class="hover_release">发行于：2026 年 5 月 18 日</div>
+<img alt="" loading="lazy" src="assets/gen/g7-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(456 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>竞速</span><span>体育</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_11">
+<h4>Threstore Studio 工具集</h4>
+<div class="hover_release">发行于：2026 年 4 月 10 日</div>
+<img alt="" loading="lazy" src="assets/gen/g11-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(192 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>软件</span><span>开发</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_1">
+<h4>VOID SIGNAL</h4>
+<div class="hover_release">发行于：2026 年 3 月 12 日</div>
+<img alt="" loading="lazy" src="assets/gen/g1-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,366 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>科幻</span><span>独立</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_6">
+<h4>星港物流</h4>
+<div class="hover_release">发行于：2026 年 2 月 2 日</div>
+<img alt="" loading="lazy" src="assets/gen/g6-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(370 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>模拟</span><span>休闲</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_2">
+<h4>潮汐纪元</h4>
+<div class="hover_release">发行于：2025 年 11 月 8 日</div>
+<img alt="" loading="lazy" src="assets/gen/g2-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(910 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>策略</span><span>模拟</span></div>
+</div>
+<div class="game_hover_data" hidden="" id="hover_11">
+<h4>Threstore Studio 工具集</h4>
+<div class="hover_release">发行于：2026 年 4 月 10 日</div>
+<img alt="" loading="lazy" src="assets/gen/g11-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(192 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>软件</span><span>开发</span></div>
+</div>
+<div class="game_hover_data" hidden="" id="hover_12">
+<h4>回声档案：重制版</h4>
+<div class="hover_release">发行于：2026 年 9 月 9 日</div>
+<img alt="" loading="lazy" src="assets/gen/g12-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(1,620 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>动作</span><span>角色扮演</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_5">
+<h4>夜行档案</h4>
+<div class="hover_release">发行于：2026 年 10 月 31 日</div>
+<img alt="" loading="lazy" src="assets/gen/g5-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(600 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>恐怖</span><span>解谜</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_6">
+<h4>星港物流</h4>
+<div class="hover_release">发行于：2026 年 2 月 2 日</div>
+<img alt="" loading="lazy" src="assets/gen/g6-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(370 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>模拟</span><span>休闲</span></div>
+</div><div class="game_hover_data" hidden="" id="hover_7">
+<h4>极速环线</h4>
+<div class="hover_release">发行于：2026 年 5 月 18 日</div>
+<img alt="" loading="lazy" src="assets/gen/g7-shot-1.svg"/>
+<div class="hover_review">总体用户评测：<br/><span class="review_positive">特别好评</span> <span class="dim">(456 篇评测)</span></div>
+<div class="hover_tags_label">用户标签：</div>
+<div class="hover_tags"><span>竞速</span><span>体育</span></div>
+</div>
+</div>
+</main>
+<footer id="footer">
+<div class="footer_content">
+<div class="footer_top">
+<div class="footer_logo"><img alt="Threstore" class="footer_logo_img" src="static/images/logo_horizontal.png"/></div>
+<div class="footer_text">
+<p>© 2026 Threstore。YOUR RESOURCE. YOUR HUB.</p>
+</div>
+<div class="footer_links">
+<div><h6>Threstore</h6><a href="about.html">关于 Threstore</a><a href="community.html">社区</a><a href="support.html">客服</a><a href="partner.html">开发者门户</a></div>
+<div><h6>商店</h6><a href="search.html">全部作品</a><a href="search-software.html">软件</a><a href="points-shop.html">点数商店</a></div>
+<div><h6>账户</h6><a href="library.html">我的库</a><a href="wallet.html">钱包</a><a href="wishlist.html">愿望单</a></div>
+</div>
+</div>
+</div>
+</footer>
+<script src="static/js/store.js?v=2"></script>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

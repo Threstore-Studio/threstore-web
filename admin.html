@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>仪表盘 - 管理控制台</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/admin.css?v=5" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/admin.ie.css?v=3"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="admin">
+<header id="admin_header">
+<div class="admin_header_inner">
+<div class="admin_brand">
+<a class="admin_logo" href="index.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<span class="admin_badge">管理控制台</span>
+</div>
+<nav class="admin_topnav">
+<a href="index.html">商店</a>
+<a href="partner.html">开发者门户</a>
+</nav>
+<div class="admin_account">
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="admin_layout">
+<aside id="admin_sidebar">
+<nav>
+<a class="active" href="admin.html">仪表盘</a>
+<a class="" href="admin-users.html">用户管理</a>
+<a class="" href="admin-games.html">游戏管理</a>
+<a class="" href="admin-game-reviews.html">上架审核</a>
+<a class="" href="admin-developer-reviews.html">开发者审核</a>
+<a class="" href="admin-reviews.html">评测审核</a>
+<a class="" href="admin-orders.html">订单</a>
+<a class="" href="admin-topups.html">充值记录</a>
+<a class="" href="admin-payouts.html">提现审核</a>
+<a class="" href="admin-keys.html">密钥审计</a>
+<a class="" href="admin-notices.html">站内通知</a>
+<a class="" href="admin.html">点数商店</a>
+<a class="" href="admin-settings.html">站点设置</a>
+</nav>
+</aside>
+<main id="admin_main">
+<div id="admin_flash">
+</div>
+<div class="admin_page_head">
+<h1>仪表盘</h1>
+<p>Threstore 平台运营概览。</p>
+</div>
+<div class="stat_grid">
+<div class="stat_card"><span class="stat_v">6</span><span class="stat_k">注册用户<em>今日 +0</em></span></div>
+<div class="stat_card"><span class="stat_v">12</span><span class="stat_k">游戏总数</span></div>
+<div class="stat_card"><span class="stat_v">18</span><span class="stat_k">评测总数</span></div>
+<div class="stat_card"><span class="stat_v">3</span><span class="stat_k">订单数<em>今日 +0</em></span></div>
+<div class="stat_card"><span class="stat_v">0</span><span class="stat_k">已生成密钥</span></div>
+<div class="stat_card accent"><span class="stat_v">18,340</span><span class="stat_k">点数流水<em>今日 0</em></span></div>
+<div class="stat_card"><span class="stat_v">1</span><span class="stat_k">近 10 分钟在线</span></div>
+<div class="stat_card"><span class="stat_v">1</span><span class="stat_k">待处理好友申请</span></div>
+<div class="stat_card accent"><span class="stat_v"><a href="admin-game-reviews.html">0</a></span><span class="stat_k">待审核上架</span></div>
+<div class="stat_card"><span class="stat_v">0</span><span class="stat_k">已下架</span></div>
+<div class="stat_card"><span class="stat_v">10</span><span class="stat_k">库中游戏条目</span></div>
+<div class="stat_card"><span class="stat_v">10</span><span class="stat_k">私信消息</span></div>
+</div>
+<div class="admin_grid">
+<div class="panel">
+<h2>近 7 天趋势</h2>
+<p class="chart_legend"><span class="dot users"></span>注册 <span class="dot orders"></span>订单 <span class="hint">（每行显示当日注册 / 订单数）</span></p>
+<div class="chart_row">
+<span class="chart_day">12-10</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:100%" title="订单 1"></span>
+</div>
+<span class="chart_nums">0 / 1</span>
+</div>
+<div class="chart_row">
+<span class="chart_day">12-11</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:0%" title="订单 0"></span>
+</div>
+<span class="chart_nums">0 / 0</span>
+</div>
+<div class="chart_row">
+<span class="chart_day">12-12</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:100%" title="订单 1"></span>
+</div>
+<span class="chart_nums">0 / 1</span>
+</div>
+<div class="chart_row">
+<span class="chart_day">12-13</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:0%" title="订单 0"></span>
+</div>
+<span class="chart_nums">0 / 0</span>
+</div>
+<div class="chart_row">
+<span class="chart_day">12-14</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:0%" title="订单 0"></span>
+</div>
+<span class="chart_nums">0 / 0</span>
+</div>
+<div class="chart_row">
+<span class="chart_day">12-15</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:0%" title="订单 0"></span>
+</div>
+<span class="chart_nums">0 / 0</span>
+</div>
+<div class="chart_row">
+<span class="chart_day">12-16</span>
+<div class="chart_bars">
+<span class="bar users" style="width:0%" title="注册 0"></span>
+<span class="bar orders" style="width:0%" title="订单 0"></span>
+</div>
+<span class="chart_nums">0 / 0</span>
+</div>
+</div>
+<div class="panel">
+<h2>最近评测</h2>
+<table class="data_table"><thead><tr><th>用户</th><th>游戏</th><th>评价</th><th>时间</th></tr></thead><tbody>
+<tr><td>PixelCat</td><td>Threstore Studio 工具集</td><td><span class="pill ok">推荐</span></td><td>2026-10-21 06:52</td></tr><tr><td>月见</td><td>深空农场</td><td><span class="pill ok">推荐</span></td><td>2026-10-24 06:52</td></tr><tr><td>Nova</td><td>深空农场</td><td><span class="pill ok">推荐</span></td><td>2026-10-27 06:52</td></tr><tr><td>Orion</td><td>极速环线</td><td><span class="pill ok">推荐</span></td><td>2026-10-30 06:52</td></tr><tr><td>Nova</td><td>星港物流</td><td><span class="pill ok">推荐</span></td><td>2026-11-02 06:52</td></tr><tr><td>Echo</td><td>夜行档案</td><td><span class="pill ok">推荐</span></td><td>2026-11-05 06:52</td></tr>
+</tbody></table>
+</div>
+</div>
+<div class="admin_grid">
+<div class="panel">
+<h2>最近订单</h2>
+<table class="data_table"><thead><tr><th>#</th><th>用户</th><th>金额</th><th>时间</th></tr></thead><tbody>
+<tr><td>#TR202612120003</td><td>Nova</td><td>¥80.00</td><td>2026-12-12 21:05</td></tr><tr><td>#TR202612080002</td><td>DemoPlayer</td><td>¥49.00</td><td>2026-12-08 19:40</td></tr><tr><td>#TR202612100001</td><td>DemoPlayer</td><td>¥54.40</td><td>2026-12-10 20:15</td></tr>
+</tbody></table>
+</div>
+<div class="panel">
+<h2>最近注册</h2>
+<table class="data_table"><thead><tr><th>#</th><th>用户名</th><th>昵称</th><th>管理员</th></tr></thead><tbody>
+<tr><td>6</td><td>echo</td><td>Echo</td><td>否</td></tr><tr><td>5</td><td>orion</td><td>Orion</td><td>否</td></tr><tr><td>4</td><td>luna</td><td>月见</td><td>否</td></tr><tr><td>3</td><td>pixel</td><td>PixelCat</td><td>否</td></tr><tr><td>2</td><td>nova</td><td>Nova</td><td>否</td></tr><tr><td>1</td><td>demo</td><td>DemoPlayer</td><td>是</td></tr>
+</tbody></table>
+</div>
+</div>
+</main>
+</div>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

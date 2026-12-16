@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>VOID SIGNAL · 成就管理 - Threstore</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/partner.css?v=20" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/partner.ie.css?v=8"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="partner">
+<header id="partner_header">
+<div class="partner_header_inner">
+<a class="partner_logo" href="partner.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<nav class="partner_nav">
+<a class="" href="partner.html">仪表盘</a>
+<a class="" href="#">团队管理</a>
+<a class="" href="#">点数物品</a>
+<a class="" href="partner-finance.html">财务</a>
+<a class="" href="#">文档</a>
+<a class="" href="#">支持</a>
+</nav>
+<div class="partner_account">
+<a class="store_link" href="index.html">商店</a>
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="partner_flash">
+</div>
+<main id="partner_main">
+<div class="app_layout">
+<aside class="app_sidebar">
+<div class="app_sidebar_head">
+<div class="app_sidebar_name">VOID SIGNAL</div>
+<div class="app_sidebar_id">AppID: 1 ·
+      <span class="st_pill st_approved">已上架</span>
+</div>
+</div>
+<nav class="app_sidebar_nav">
+<a class="" href="partner-app-1.html">概览</a>
+<a class="" href="partner-app-1-store.html">商店页面</a>
+<a class="" href="partner-app-1-analytics.html">数据看板</a>
+<a class="" href="partner-app-1-reviews.html">评测与反馈</a>
+<a class="" href="partner-app-1-promotion.html">推广</a>
+<a class="" href="partner-app-1-announcements.html">公告运营</a>
+<a class="" href="partner-app-1.html">销售报告</a>
+<a class="" href="partner-app-1-builds.html">版本管理</a>
+<a class="" href="partner-app-1.html">Threstore SDK</a>
+<a class="active" href="partner-app-1-achievements.html">成就管理</a>
+<a class="" href="partner-app-1-share.html">应用共享</a>
+</nav>
+<div class="app_sidebar_foot">
+<a href="app-1.html" target="_blank">在商店中查看 ↗</a>
+<a href="partner.html">← 返回仪表盘</a>
+</div>
+</aside>
+<div class="app_main">
+<div class="panel">
+<h2>成就管理</h2>
+<p class="hint">为「VOID SIGNAL」配置成就。玩家通过 Threstore SDK API 解锁后可获得点数与经验，可用于游戏内的成就系统。</p>
+<p class="hint mono">API：GET /api/threstore/v1/apps/1/achievements · POST .../achievements/&lt;code&gt;/unlock</p>
+</div>
+<div class="panel">
+<h3 class="media_sub">成就列表</h3>
+<div class="ach_grid">
+<div class="ach_card">
+<div class="ach_icon"></div>
+<div class="ach_body">
+<div class="ach_name">第一次回应 <span class="hint mono">first_signal</span></div>
+<p class="hint">在空间站中接收到第一段信号。</p>
+<div class="ach_meta">+10 点 · +20 经验</div>
+</div>
+<div class="ach_actions">
+<button class="btn_ghost ach_edit" data-code="first_signal" data-desc="在空间站中接收到第一段信号。" data-exp="20" data-icon="" data-id="1" data-name="第一次回应" data-points="10" type="button">编辑</button>
+<form action="#" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="delete"/>
+<input name="aid" type="hidden" value="1"/>
+<button class="btn_ghost" type="submit">删除</button>
+</form>
+</div>
+</div>
+<div class="ach_card">
+<div class="ach_icon"></div>
+<div class="ach_body">
+<div class="ach_name">穿过信号塔 <span class="hint mono">tower_clear</span></div>
+<p class="hint">完成第三章。</p>
+<div class="ach_meta">+20 点 · +40 经验</div>
+</div>
+<div class="ach_actions">
+<button class="btn_ghost ach_edit" data-code="tower_clear" data-desc="完成第三章。" data-exp="40" data-icon="" data-id="2" data-name="穿过信号塔" data-points="20" type="button">编辑</button>
+<form action="#" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="delete"/>
+<input name="aid" type="hidden" value="2"/>
+<button class="btn_ghost" type="submit">删除</button>
+</form>
+</div>
+</div>
+<div class="ach_card">
+<div class="ach_icon"></div>
+<div class="ach_body">
+<div class="ach_name">档案收集者 <span class="hint mono">all_logs</span></div>
+<p class="hint">收集空间站里全部 24 份日志。</p>
+<div class="ach_meta">+50 点 · +100 经验</div>
+</div>
+<div class="ach_actions">
+<button class="btn_ghost ach_edit" data-code="all_logs" data-desc="收集空间站里全部 24 份日志。" data-exp="100" data-icon="" data-id="3" data-name="档案收集者" data-points="50" type="button">编辑</button>
+<form action="#" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="delete"/>
+<input name="aid" type="hidden" value="3"/>
+<button class="btn_ghost" type="submit">删除</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="panel">
+<h3 class="media_sub" id="ach_form_title">新建成就</h3>
+<form action="#" class="ach_form js-autosave-hint" id="ach_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input id="ach_action" name="action" type="hidden" value="create"/>
+<input id="ach_aid" name="aid" type="hidden" value=""/>
+<div class="ach_fields">
+<label>成就编号（英文/数字）<input id="ach_code" maxlength="40" name="code" placeholder="如 first_win" required="" type="text"/></label>
+<label>名称<input id="ach_name" maxlength="60" name="name" required="" type="text"/></label>
+<label>图标（Emoji）<input id="ach_icon" maxlength="10" name="icon" type="text" value="🏆"/></label>
+<label>奖励点数<input id="ach_points" min="0" name="points" type="number" value="0"/></label>
+<label>奖励经验<input id="ach_exp" min="0" name="exp" type="number" value="0"/></label>
+<label class="wide">描述<input id="ach_desc" maxlength="200" name="description" type="text"/></label>
+</div>
+<div class="form_actions">
+<button class="btn_primary" id="ach_submit" type="submit">创建成就</button>
+<button class="btn_ghost" hidden="" id="ach_cancel" type="button">取消编辑</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var form = document.getElementById('ach_form');
+  var actionEl = document.getElementById('ach_action');
+  var aidEl = document.getElementById('ach_aid');
+  var title = document.getElementById('ach_form_title');
+  var submit = document.getElementById('ach_submit');
+  var cancel = document.getElementById('ach_cancel');
+  document.querySelectorAll('.ach_edit').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var d = btn.dataset;
+      actionEl.value = 'edit'; aidEl.value = d.id;
+      document.getElementById('ach_code').value = d.code;
+      document.getElementById('ach_name').value = d.name;
+      document.getElementById('ach_icon').value = d.icon || '🏆';
+      document.getElementById('ach_points').value = d.points;
+      document.getElementById('ach_exp').value = d.exp;
+      document.getElementById('ach_desc').value = d.desc || '';
+      title.textContent = '编辑成就：' + d.name;
+      submit.textContent = '保存修改'; cancel.hidden = false;
+      form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  cancel.addEventListener('click', function () {
+    form.reset(); actionEl.value = 'create'; aidEl.value = '';
+    title.textContent = '新建成就'; submit.textContent = '创建成就'; cancel.hidden = true;
+  });
+})();
+</script>
+</main>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

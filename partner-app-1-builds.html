@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>VOID SIGNAL · 版本管理 - Threstore</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/partner.css?v=20" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/partner.ie.css?v=8"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="partner">
+<header id="partner_header">
+<div class="partner_header_inner">
+<a class="partner_logo" href="partner.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<nav class="partner_nav">
+<a class="" href="partner.html">仪表盘</a>
+<a class="" href="#">团队管理</a>
+<a class="" href="#">点数物品</a>
+<a class="" href="partner-finance.html">财务</a>
+<a class="" href="#">文档</a>
+<a class="" href="#">支持</a>
+</nav>
+<div class="partner_account">
+<a class="store_link" href="index.html">商店</a>
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="partner_flash">
+</div>
+<main id="partner_main">
+<div class="app_layout">
+<aside class="app_sidebar">
+<div class="app_sidebar_head">
+<div class="app_sidebar_name">VOID SIGNAL</div>
+<div class="app_sidebar_id">AppID: 1 ·
+      <span class="st_pill st_approved">已上架</span>
+</div>
+</div>
+<nav class="app_sidebar_nav">
+<a class="" href="partner-app-1.html">概览</a>
+<a class="" href="partner-app-1-store.html">商店页面</a>
+<a class="" href="partner-app-1-analytics.html">数据看板</a>
+<a class="" href="partner-app-1-reviews.html">评测与反馈</a>
+<a class="" href="partner-app-1-promotion.html">推广</a>
+<a class="" href="partner-app-1-announcements.html">公告运营</a>
+<a class="" href="partner-app-1.html">销售报告</a>
+<a class="active" href="partner-app-1-builds.html">版本管理</a>
+<a class="" href="partner-app-1.html">Threstore SDK</a>
+<a class="" href="partner-app-1-achievements.html">成就管理</a>
+<a class="" href="partner-app-1-share.html">应用共享</a>
+</nav>
+<div class="app_sidebar_foot">
+<a href="app-1.html" target="_blank">在商店中查看 ↗</a>
+<a href="partner.html">← 返回仪表盘</a>
+</div>
+</aside>
+<div class="app_main">
+<div class="panel version_head">
+<div>
+<h2>版本管理</h2>
+<p class="hint">只负责文件包的版本管理与上传；商店信息在「商店页面」维护。灰度发布按玩家稳定哈希放量，「设为商店在用」决定玩家下载的当前版本。</p>
+</div>
+<div class="version_meta">
+<a class="btn_ghost" href="partner-app-1.html" target="_blank">查看 settings.json ↗</a>
+<span class="hint mono">uploads/apps/1/settings.json</span>
+</div>
+</div>
+<div class="version_stats">
+<div class="overview_item"><span class="k">最新默认版本</span><span class="v">—</span></div>
+<div class="overview_item"><span class="k">文件包数量</span><span class="v">0</span></div>
+<div class="overview_item"><span class="k">已发布</span><span class="v">0</span></div>
+<div class="overview_item"><span class="k">占用空间</span><span class="v">0.0 MB</span></div>
+</div>
+<div class="panel">
+<h2>上传新版本</h2>
+<p class="hint">支持 zip、7z、pak、bin、json、txt、exe、msi、bat、cmd，单个文件不超过 2GB。每个版本单独选择安装类型、启动程序与灰度比例。存档位置沿用 Threstore SDK 配置。</p>
+<form action="#" enctype="multipart/form-data" id="build_upload_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="upload"/>
+<div class="version_upload_grid">
+<div class="field">
+<label>版本号</label>
+<input name="version" placeholder="例如 1.2.0" required="" type="text"/>
+</div>
+<div class="field">
+<label>发布渠道</label>
+<select name="branch">
+<option value="default">正式渠道</option>
+<option value="beta">测试渠道</option>
+<option value="internal">内测草稿</option>
+</select>
+</div>
+<div class="field">
+<label>安装类型</label>
+<select name="install_method">
+<option selected="" value="archive">压缩包直接解压</option>
+<option value="installer">可执行程序静默安装</option>
+<option value="other">其他文件直接复制</option>
+</select>
+</div>
+<div class="field">
+<label>启动程序（相对安装目录）</label>
+<input name="launch_exe" placeholder="例如 game.exe 或 bin/game.exe" required="" type="text" value="game.exe"/>
+<p class="hint">安装完成后的启动程序，不区分大小写。</p>
+</div>
+<div class="field">
+<label>静默安装参数</label>
+<input name="installer_args" placeholder="/S /D={install_dir}" type="text" value=""/>
+<p class="hint">仅「可执行程序静默安装」使用；MSI 自动追加 /qn /norestart。</p>
+</div>
+<div class="field">
+<label>灰度发布比例（%）</label>
+<input max="100" min="1" name="rollout_percent" type="number" value="100"/>
+<p class="hint">100 全量；小于 100 按玩家稳定哈希放量。</p>
+</div>
+<div class="field wide">
+<label>更新说明 / 变更日志（可选）</label>
+<textarea maxlength="500" name="notes" placeholder="这个版本更新了什么，例如：修复存档读取失败、优化启动速度" rows="2"></textarea>
+</div>
+<div class="field wide">
+<label>文件包</label>
+<input id="build_package" name="package" required="" type="file"/>
+</div>
+</div>
+<div class="upload_progress" hidden="" id="upload_progress">
+<div class="upload_bar"><span id="upload_bar_fill"></span></div>
+<p class="upload_info" id="upload_info">准备上传…</p>
+</div>
+<div class="form_actions">
+<button class="btn_primary" id="upload_btn" type="submit">上传版本</button>
+</div>
+</form>
+</div>
+<div class="panel">
+<div class="version_list_head">
+<h2>版本列表 <span class="hint">（0 / 0）</span></h2>
+<div class="version_filters">
+<span class="hint">渠道：</span>
+<a class="filter_chip active" href="partner-app-1-builds.html">全部</a>
+<a class="filter_chip" href="partner-app-1-builds.html">正式</a>
+<a class="filter_chip" href="partner-app-1-builds.html">测试</a>
+<a class="filter_chip" href="partner-app-1-builds.html">内测</a>
+<span class="hint">状态：</span>
+<a class="filter_chip active" href="partner-app-1-builds.html">全部</a>
+<a class="filter_chip" href="partner-app-1-builds.html">已发布</a>
+<a class="filter_chip" href="partner-app-1-builds.html">草稿</a>
+</div>
+</div>
+<p class="hint">当前筛选下没有版本。使用上方表单上传第一个文件包。</p>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var form = document.getElementById('build_upload_form');
+  if (!form || !window.FormData || !window.XMLHttpRequest) return;
+  var box = document.getElementById('upload_progress');
+  var bar = document.getElementById('upload_bar_fill');
+  var info = document.getElementById('upload_info');
+  var btn = document.getElementById('upload_btn');
+  var fileInput = document.getElementById('build_package');
+  var LIMIT = 2 * 1024 * 1024 * 1024;
+  function fmt(n) {
+    if (n >= 1024 * 1024 * 1024) return (n / 1024 / 1024 / 1024).toFixed(2) + ' GB';
+    if (n >= 1024 * 1024) return (n / 1024 / 1024).toFixed(1) + ' MB';
+    if (n >= 1024) return (n / 1024).toFixed(0) + ' KB';
+    return n + ' B';
+  }
+  form.addEventListener('submit', function (ev) {
+    var file = fileInput.files && fileInput.files[0];
+    if (!file) return;
+    if (file.size > LIMIT) {
+      ev.preventDefault();
+      box.hidden = false; bar.style.width = '0%';
+      info.className = 'upload_info error'; info.textContent = '文件超过 2GB 上限';
+      return;
+    }
+    ev.preventDefault();
+    var data = new FormData(form);
+    var xhr = new XMLHttpRequest();
+    var start = Date.now();
+    btn.disabled = true;
+    box.hidden = false; bar.style.width = '0%';
+    info.className = 'upload_info'; info.textContent = '准备上传…';
+    xhr.upload.onprogress = function (e) {
+      if (!e.lengthComputable) return;
+      var pct = Math.floor(e.loaded * 100 / e.total);
+      bar.style.width = pct + '%';
+      var speed = e.loaded / Math.max(1, (Date.now() - start) / 1000);
+      info.textContent = pct + '%  ·  ' + fmt(e.loaded) + ' / ' + fmt(e.total) + '  ·  ' + fmt(speed) + '/s';
+    };
+    xhr.onload = function () {
+      btn.disabled = false;
+      var data = {};
+      try { data = JSON.parse(xhr.responseText || '{}'); } catch (e) { data = {}; }
+      if (xhr.status >= 200 && xhr.status < 400 && data.ok !== false) {
+        bar.style.width = '100%'; info.textContent = '上传完成，正在刷新…';
+        window.location.reload();
+      } else if (xhr.status === 413) {
+        info.className = 'upload_info error'; info.textContent = '文件超过服务器上限（2GB），请压缩后再试。';
+      } else {
+        info.className = 'upload_info error';
+        info.textContent = data.error || ('上传失败（HTTP ' + xhr.status + '），请重试。');
+      }
+    };
+    xhr.onerror = function () {
+      btn.disabled = false;
+      info.className = 'upload_info error'; info.textContent = '网络错误，上传失败。';
+    };
+    xhr.open('POST', form.getAttribute('action') || window.location.pathname, true);
+    xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+    xhr.send(data);
+  });
+})();
+</script>
+</main>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

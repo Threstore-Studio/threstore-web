@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>VOID SIGNAL · 应用共享 - Threstore</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/partner.css?v=20" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/partner.ie.css?v=8"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="partner">
+<header id="partner_header">
+<div class="partner_header_inner">
+<a class="partner_logo" href="partner.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<nav class="partner_nav">
+<a class="" href="partner.html">仪表盘</a>
+<a class="" href="#">团队管理</a>
+<a class="" href="#">点数物品</a>
+<a class="" href="partner-finance.html">财务</a>
+<a class="" href="#">文档</a>
+<a class="" href="#">支持</a>
+</nav>
+<div class="partner_account">
+<a class="store_link" href="index.html">商店</a>
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="partner_flash">
+</div>
+<main id="partner_main">
+<div class="app_layout">
+<aside class="app_sidebar">
+<div class="app_sidebar_head">
+<div class="app_sidebar_name">VOID SIGNAL</div>
+<div class="app_sidebar_id">AppID: 1 ·
+      <span class="st_pill st_">已上架</span>
+</div>
+</div>
+<nav class="app_sidebar_nav">
+<a class="" href="partner-app-1.html">概览</a>
+<a class="" href="partner-app-1-store.html">商店页面</a>
+<a class="" href="partner-app-1-analytics.html">数据看板</a>
+<a class="" href="partner-app-1-reviews.html">评测与反馈</a>
+<a class="" href="partner-app-1-promotion.html">推广</a>
+<a class="" href="partner-app-1-announcements.html">公告运营</a>
+<a class="" href="partner-app-1.html">销售报告</a>
+<a class="" href="partner-app-1-builds.html">版本管理</a>
+<a class="" href="partner-app-1.html">Threstore SDK</a>
+<a class="" href="partner-app-1-achievements.html">成就管理</a>
+<a class="active" href="partner-app-1-share.html">应用共享</a>
+</nav>
+<div class="app_sidebar_foot">
+<a href="app-1.html" target="_blank">在商店中查看 ↗</a>
+<a href="partner.html">← 返回仪表盘</a>
+</div>
+</aside>
+<div class="app_main">
+<div class="panel">
+<h2>应用共享（团队协作）</h2>
+<p class="hint">把「VOID SIGNAL」共享给其他已通过认证的开发者，对方即可在开发者门户中共同管理此应用（商店设置、版本、成就、Threstore SDK 等）。这适合团队里多人协作维护同一个团体应用。</p>
+</div>
+<div class="panel">
+<h3 class="media_sub">已共享的协作者</h3>
+<p class="hint">还没有共享给任何人。</p>
+</div>
+<div class="panel">
+<h3 class="media_sub">添加协作者</h3>
+<form action="#" class="share_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<label>选择已认证的开发者
+          <select name="member" required="">
+<option value="">选择开发者…</option>
+<option value="2">Nova（@nova）</option>
+<option value="3">PixelCat（@pixel）</option>
+<option value="4">月见（@luna）</option>
+</select>
+</label>
+<div class="form_actions"><button class="btn_primary" type="submit">共享应用</button></div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

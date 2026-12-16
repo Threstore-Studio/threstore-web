@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>站内通知 - 管理控制台</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/admin.css?v=5" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/admin.ie.css?v=3"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="admin">
+<header id="admin_header">
+<div class="admin_header_inner">
+<div class="admin_brand">
+<a class="admin_logo" href="index.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<span class="admin_badge">管理控制台</span>
+</div>
+<nav class="admin_topnav">
+<a href="index.html">商店</a>
+<a href="partner.html">开发者门户</a>
+</nav>
+<div class="admin_account">
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="admin_layout">
+<aside id="admin_sidebar">
+<nav>
+<a class="" href="admin.html">仪表盘</a>
+<a class="" href="admin-users.html">用户管理</a>
+<a class="" href="admin-games.html">游戏管理</a>
+<a class="" href="admin-game-reviews.html">上架审核</a>
+<a class="" href="admin-developer-reviews.html">开发者审核</a>
+<a class="" href="admin-reviews.html">评测审核</a>
+<a class="" href="admin-orders.html">订单</a>
+<a class="" href="admin-topups.html">充值记录</a>
+<a class="" href="admin-payouts.html">提现审核</a>
+<a class="" href="admin-keys.html">密钥审计</a>
+<a class="active" href="admin-notices.html">站内通知</a>
+<a class="" href="admin.html">点数商店</a>
+<a class="" href="admin-settings.html">站点设置</a>
+</nav>
+</aside>
+<main id="admin_main">
+<div id="admin_flash">
+</div>
+<div class="admin_page_head">
+<h1>站内通知</h1>
+<p>发布后，用户下次进入网站时会看到弹窗提示。</p>
+</div>
+<div class="panel">
+<h2>发布通知</h2>
+<form action="#" class="admin_form_grid" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<label>标题<input maxlength="100" name="title" placeholder="通知标题" required="" type="text"/></label>
+<label class="wide">内容<textarea maxlength="2000" name="body" placeholder="通知内容" required="" rows="3"></textarea></label>
+<div class="form_actions"><button class="btn_sm" type="submit">发布通知</button></div>
+</form>
+</div>
+<div class="panel">
+<table class="data_table">
+<thead><tr><th>#</th><th>标题</th><th>内容</th><th>状态</th><th>已读</th><th>时间</th><th>操作</th></tr></thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>开发者门户上线财务与提现</td>
+<td class="review_body">开发者可以在门户内查看分成明细并提交提现申请。</td>
+<td><span class="pill ok">启用</span></td>
+<td>1</td>
+<td>2026-12-13 06:52</td>
+<td class="user_actions">
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm">停用</button></form>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form>
+</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Threstore 桌面客户端 1.1 发布</td>
+<td class="review_body">新增全局限速、下载队列与系统托盘，支持分片断点续传。</td>
+<td><span class="pill ok">启用</span></td>
+<td>1</td>
+<td>2026-12-13 06:52</td>
+<td class="user_actions">
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm">停用</button></form>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form>
+</td>
+</tr>
+<tr>
+<td>1</td>
+<td>冬季特卖现已开启</td>
+<td class="review_body">12 月 22 日前，VOID SIGNAL、夜行档案等作品最高 50% 折扣。</td>
+<td><span class="pill ok">启用</span></td>
+<td>1</td>
+<td>2026-12-13 06:52</td>
+<td class="user_actions">
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm">停用</button></form>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>站点设置 - 管理控制台</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/admin.css?v=5" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/admin.ie.css?v=3"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="admin">
+<header id="admin_header">
+<div class="admin_header_inner">
+<div class="admin_brand">
+<a class="admin_logo" href="index.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<span class="admin_badge">管理控制台</span>
+</div>
+<nav class="admin_topnav">
+<a href="index.html">商店</a>
+<a href="partner.html">开发者门户</a>
+</nav>
+<div class="admin_account">
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="admin_layout">
+<aside id="admin_sidebar">
+<nav>
+<a class="" href="admin.html">仪表盘</a>
+<a class="" href="admin-users.html">用户管理</a>
+<a class="" href="admin-games.html">游戏管理</a>
+<a class="" href="admin-game-reviews.html">上架审核</a>
+<a class="" href="admin-developer-reviews.html">开发者审核</a>
+<a class="" href="admin-reviews.html">评测审核</a>
+<a class="" href="admin-orders.html">订单</a>
+<a class="" href="admin-topups.html">充值记录</a>
+<a class="" href="admin-payouts.html">提现审核</a>
+<a class="" href="admin-keys.html">密钥审计</a>
+<a class="" href="admin-notices.html">站内通知</a>
+<a class="" href="admin.html">点数商店</a>
+<a class="active" href="admin-settings.html">站点设置</a>
+</nav>
+</aside>
+<main id="admin_main">
+<div id="admin_flash">
+</div>
+<div class="admin_page_head">
+<h1>站点设置</h1>
+<p>统一配置首页布局、视觉样式、权限开关、积分规则、点数商店推荐，以及支付网关与开发者分成。</p>
+</div>
+<section class="set_card">
+<div class="set_card_head"><h2>页面布局</h2><span class="hint">控制商店首页各板块是否显示与排列顺序</span></div>
+<form action="#" class="set_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="save_layout"/>
+<div class="layout_list" id="layout_list">
+<div class="layout_row" data-key="featured" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="featured"/>
+<label class="switch_row">
+<input checked="" name="sec_featured" type="checkbox"/>
+<span class="sec_name">精选轮播</span>
+<span class="sec_key hint mono">featured</span>
+</label>
+</div>
+<div class="layout_row" data-key="recommended" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="recommended"/>
+<label class="switch_row">
+<input checked="" name="sec_recommended" type="checkbox"/>
+<span class="sec_name">为你推荐</span>
+<span class="sec_key hint mono">recommended</span>
+</label>
+</div>
+<div class="layout_row" data-key="event_banner" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="event_banner"/>
+<label class="switch_row">
+<input checked="" name="sec_event_banner" type="checkbox"/>
+<span class="sec_name">活动横幅</span>
+<span class="sec_key hint mono">event_banner</span>
+</label>
+</div>
+<div class="layout_row" data-key="points_home" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="points_home"/>
+<label class="switch_row">
+<input checked="" name="sec_points_home" type="checkbox"/>
+<span class="sec_name">点数商店精选</span>
+<span class="sec_key hint mono">points_home</span>
+</label>
+</div>
+<div class="layout_row" data-key="specials" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="specials"/>
+<label class="switch_row">
+<input checked="" name="sec_specials" type="checkbox"/>
+<span class="sec_name">折扣与活动</span>
+<span class="sec_key hint mono">specials</span>
+</label>
+</div>
+<div class="layout_row" data-key="tags" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="tags"/>
+<label class="switch_row">
+<input checked="" name="sec_tags" type="checkbox"/>
+<span class="sec_name">热门分类</span>
+<span class="sec_key hint mono">tags</span>
+</label>
+</div>
+<div class="layout_row" data-key="new" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="new"/>
+<label class="switch_row">
+<input checked="" name="sec_new" type="checkbox"/>
+<span class="sec_name">新品与热门</span>
+<span class="sec_key hint mono">new</span>
+</label>
+</div>
+<div class="layout_row" data-key="tabs" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="tabs"/>
+<label class="switch_row">
+<input checked="" name="sec_tabs" type="checkbox"/>
+<span class="sec_name">分类标签页</span>
+<span class="sec_key hint mono">tabs</span>
+</label>
+</div>
+<div class="layout_row" data-key="categories" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="categories"/>
+<label class="switch_row">
+<input checked="" name="sec_categories" type="checkbox"/>
+<span class="sec_name">分类磁贴</span>
+<span class="sec_key hint mono">categories</span>
+</label>
+</div>
+<div class="layout_row" data-key="software" draggable="true">
+<span class="drag_handle" title="拖动排序">⋮⋮</span>
+<input class="sec_order" name="section_order" type="hidden" value="software"/>
+<label class="switch_row">
+<input checked="" name="sec_software" type="checkbox"/>
+<span class="sec_name">软件专区</span>
+<span class="sec_key hint mono">software</span>
+</label>
+</div>
+</div>
+<p class="hint">勾选需要显示的板块，拖动行可调整顺序。保存后刷新商店首页生效。</p>
+<div class="form_actions"><button class="btn_sm primary" type="submit">保存布局</button></div>
+</form>
+</section>
+<section class="set_card">
+<div class="set_card_head"><h2>视觉样式</h2><span class="hint">覆盖全站强调色、页面底色与圆角</span></div>
+<form action="#" class="set_form admin_form_grid" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="save_theme"/>
+<label>强调色<input name="accent" type="color" value="#ffffff"/></label>
+<label>页面底色<input name="bg_page" type="color" value="#0d0d0d"/></label>
+<label>圆角（px）<input max="40" min="0" name="radius" type="number" value="12"/></label>
+<div class="theme_preview" style="--pv-accent:#ffffff;--pv-radius:12px;">
+<span class="pv_btn">白色按钮</span><span class="pv_card">圆角卡片预览</span>
+</div>
+<div class="form_actions wide"><button class="btn_sm primary" type="submit">保存样式</button></div>
+</form>
+</section>
+<section class="set_card">
+<div class="set_card_head"><h2>权限开关</h2><span class="hint">一键开启或关闭对应功能，关闭后相关入口与接口将不可用</span></div>
+<form action="#" class="set_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="save_permissions"/>
+<div class="perm_grid">
+<label class="perm_item">
+<input checked="" name="perm_web_download" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">网页端游戏下载</span>
+<span class="perm_key hint mono">web_download</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_client_download" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">客户端安装包下载</span>
+<span class="perm_key hint mono">client_download</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_client_api" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">客户端 API（/api/client）</span>
+<span class="perm_key hint mono">client_api</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_yqzxwork_api" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">Threstore 客户端 API</span>
+<span class="perm_key hint mono">yqzxwork_api</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_registration" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">用户注册</span>
+<span class="perm_key hint mono">registration</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_community" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">社区发帖与回复</span>
+<span class="perm_key hint mono">community</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_reviews" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">游戏评测发布</span>
+<span class="perm_key hint mono">reviews</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_points_shop" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">点数商店兑换</span>
+<span class="perm_key hint mono">points_shop</span>
+</label>
+<label class="perm_item">
+<input checked="" name="perm_developer_apply" type="checkbox"/>
+<span class="switch_ui"></span>
+<span class="perm_label">开发者入驻申请</span>
+<span class="perm_key hint mono">developer_apply</span>
+</label>
+</div>
+<div class="form_actions"><button class="btn_sm primary" type="submit">保存权限</button></div>
+</form>
+</section>
+<section class="set_card">
+<div class="set_card_head"><h2>积分与经验规则</h2><span class="hint">配置各行为奖励；经验每 200 点升 1 级，评论/社区每日经验上限可设</span></div>
+<form action="#" class="set_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="save_points_rules"/>
+<div class="rules_grid">
+<div class="rules_col">
+<h3>点数奖励</h3>
+<label>每日登录 <input min="0" name="rule_login" type="number" value="100"/></label>
+<label>发评论 <input min="0" name="rule_review" type="number" value="50"/></label>
+<label>社区回复 <input min="0" name="rule_reply" type="number" value="50"/></label>
+<label>社区发文 <input min="0" name="rule_topic" type="number" value="200"/></label>
+<label>应用被下载（给开发者） <input min="0" name="rule_download_dev" type="number" value="400"/></label>
+<label>每日签到 <input min="0" name="rule_signin" type="number" value="50"/></label>
+<label>连续签到额外 <input min="0" name="rule_signin_streak" type="number" value="100"/></label>
+</div>
+<div class="rules_col">
+<h3>经验奖励</h3>
+<label>每日登录 <input min="0" name="rule_exp_login" type="number" value="100"/></label>
+<label>发评论 <input min="0" name="rule_exp_review" type="number" value="50"/></label>
+<label>社区回复 <input min="0" name="rule_exp_reply" type="number" value="50"/></label>
+<label>社区发文 <input min="0" name="rule_exp_topic" type="number" value="200"/></label>
+<label>应用被下载 <input min="0" name="rule_exp_download_dev" type="number" value="400"/></label>
+<label>每日签到 <input min="0" name="rule_exp_signin" type="number" value="50"/></label>
+<label>连续签到额外 <input min="0" name="rule_exp_signin_streak" type="number" value="100"/></label>
+<label>升级所需经验 <input min="1" name="rule_exp_per_level" type="number" value="200"/></label>
+<label>评论/社区每日经验上限 <input min="0" name="rule_daily_exp_cap" type="number" value="200"/></label>
+</div>
+</div>
+<div class="form_actions"><button class="btn_sm primary" type="submit">保存规则</button></div>
+</form>
+</section>
+<section class="set_card">
+<div class="set_card_head"><h2>点数商店推荐</h2><span class="hint">填写物品编号（code），多个用英文逗号分隔，按填写顺序展示</span></div>
+<form action="#" class="set_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="save_picks"/>
+<label class="wide">商店首页「点数精选」<input name="point_picks" placeholder="例如: tx_pvz_01, bq_xxx" type="text" value=""/></label>
+<label class="wide">点数商店页顶部推荐<input name="shop_featured" placeholder="例如: zybg_pvz_01" type="text" value=""/></label>
+<div class="picks_ref">
+<span class="hint">可用物品编号（点击填入上方的输入框）：</span>
+<div class="picks_tags">
+<button class="pick_tag" data-code="bg_1" title="雪原晨光" type="button">bg_1</button>
+<button class="pick_tag" data-code="bg_2" title="港湾夜色" type="button">bg_2</button>
+<button class="pick_tag" data-code="bg_3" title="锈色轨道" type="button">bg_3</button>
+<button class="pick_tag" data-code="bg_4" title="纸上星图" type="button">bg_4</button>
+<button class="pick_tag" data-code="bg_5" title="雾港微光" type="button">bg_5</button>
+<button class="pick_tag" data-code="bg_6" title="青田暮色" type="button">bg_6</button>
+<button class="pick_tag" data-code="tx_1" title="银" type="button">tx_1</button>
+<button class="pick_tag" data-code="tx_2" title="岚" type="button">tx_2</button>
+<button class="pick_tag" data-code="tx_3" title="昼" type="button">tx_3</button>
+<button class="pick_tag" data-code="tx_4" title="夜" type="button">tx_4</button>
+<button class="pick_tag" data-code="zybg_1" title="雾岭" type="button">zybg_1</button>
+<button class="pick_tag" data-code="zybg_2" title="沙丘" type="button">zybg_2</button>
+<button class="pick_tag" data-code="zybg_3" title="极夜" type="button">zybg_3</button>
+<button class="pick_tag" data-code="bq_1" title="微笑" type="button">bq_1</button>
+<button class="pick_tag" data-code="bq_2" title="思考" type="button">bq_2</button>
+<button class="pick_tag" data-code="bq_3" title="赞" type="button">bq_3</button>
+<button class="pick_tag" data-code="txk_1" title="银环" type="button">txk_1</button>
+<button class="pick_tag" data-code="txk_2" title="金环" type="button">txk_2</button>
+<button class="pick_tag" data-code="txk_3" title="墨环" type="button">txk_3</button>
+</div>
+</div>
+<div class="form_actions"><button class="btn_sm primary" type="submit">保存推荐</button></div>
+</form>
+</section>
+<section class="set_card">
+<div class="set_card_head"><h2>支付网关与分成</h2><span class="hint">配置微信/支付宝商户信息；测试模式开启时无需真实商户号即可演示充值到账</span></div>
+<form action="#" class="set_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<input name="action" type="hidden" value="save_payment"/>
+<div class="perm_grid">
+<label class="perm_item"><input name="wechat_enabled" type="checkbox"/><span class="switch_ui"></span><span class="perm_label">启用微信支付</span></label>
+<label class="perm_item"><input name="alipay_enabled" type="checkbox"/><span class="switch_ui"></span><span class="perm_label">启用支付宝</span></label>
+<label class="perm_item"><input checked="" name="test_mode" type="checkbox"/><span class="switch_ui"></span><span class="perm_label">测试模式（模拟支付）</span></label>
+</div>
+<div class="pay_cfg_grid">
+<div class="pay_cfg_col">
+<h3>微信支付（Native 扫码 / v2）</h3>
+<label>商户号 mch_id<input name="wechat_mchid" placeholder="例：1900000001" type="text" value=""/></label>
+<label>AppID<input name="wechat_appid" placeholder="公众号/开放平台 AppID" type="text" value=""/></label>
+<label>API 密钥<input name="wechat_key" placeholder="商户 API 密钥" type="text" value=""/></label>
+<label>回调地址<input name="wechat_notify" placeholder="留空则自动使用本站 /pay/notify/wechat" type="text" value=""/></label>
+</div>
+<div class="pay_cfg_col">
+<h3>支付宝（当面付）</h3>
+<label>AppID<input name="alipay_appid" placeholder="例：2021000000000000" type="text" value=""/></label>
+<label>应用私钥<input name="alipay_private_key" placeholder="RSA2 应用私钥（PEM 或 base64）" type="text" value=""/></label>
+<label>支付宝公钥<input name="alipay_public_key" placeholder="用于验签的支付宝公钥" type="text" value=""/></label>
+<label>回调地址<input name="alipay_notify" placeholder="留空则自动使用本站 /pay/notify/alipay" type="text" value=""/></label>
+</div>
+</div>
+<label class="wide">开发者分成比例（%）<input max="100" min="0" name="revenue_share" style="max-width:120px" type="number" value="70"/></label>
+<p class="hint">真实收款需管理员填写商户信息并关闭测试模式；密钥仅保存在服务端配置，不会下发到浏览器。</p>
+<div class="form_actions"><button class="btn_sm primary" type="submit">保存支付配置</button></div>
+</form>
+</section>
+<script>
+(function () {
+  // 板块拖动排序
+  var list = document.getElementById('layout_list');
+  if (list) {
+    var dragging = null;
+    list.querySelectorAll('.layout_row').forEach(function (row) {
+      row.addEventListener('dragstart', function () { dragging = row; });
+      row.addEventListener('dragover', function (e) { e.preventDefault(); });
+      row.addEventListener('drop', function (e) {
+        if (dragging && dragging !== row) {
+          var box = row.getBoundingClientRect();
+          if (e.clientY < box.top + box.height / 2) list.insertBefore(dragging, row);
+          else list.insertBefore(dragging, row.nextSibling);
+        }
+      });
+    });
+    list.addEventListener('dragend', function () {
+      list.querySelectorAll('.layout_row').forEach(function (r) {
+        r.querySelector('.sec_order').value = r.getAttribute('data-key');
+      });
+    });
+  }
+  // 点击物品编号追加到推荐输入框
+  var picks = document.querySelector('[name=point_picks]');
+  document.querySelectorAll('.pick_tag').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!picks) return;
+      var cur = picks.value.split(',').map(function (x) { return x.trim(); }).filter(Boolean);
+      if (cur.indexOf(btn.dataset.code) === -1) cur.push(btn.dataset.code);
+      picks.value = cur.join(', ');
+    });
+  });
+})();
+</script>
+</main>
+</div>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

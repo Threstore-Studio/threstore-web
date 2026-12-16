@@ -1,0 +1,15 @@
+
+#tr-demo-badge{position:fixed;right:16px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:8px;
+  padding:7px 12px;border-radius:999px;background:rgba(14,15,20,.88);color:#e8eaf0;
+  border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  font:500 12px/1 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  box-shadow:0 8px 24px rgba(0,0,0,.35);letter-spacing:.02em}
+#tr-demo-badge .dot{width:7px;height:7px;border-radius:50%;background:#5ad18a;box-shadow:0 0 0 3px rgba(90,209,138,.18)}
+#tr-demo-badge a{color:#9ecbff;text-decoration:none}
+#tr-demo-badge a:hover{text-decoration:underline}
+#tr-demo-toast{position:fixed;left:50%;bottom:72px;transform:translateX(-50%) translateY(8px);z-index:100000;
+  padding:9px 16px;border-radius:10px;background:rgba(20,22,28,.95);color:#fff;font-size:13px;
+  border:1px solid rgba(255,255,255,.14);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;
+  max-width:86vw;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+#tr-demo-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (max-width:600px){#tr-demo-badge{right:10px;bottom:10px;padding:6px 10px;font-size:11px}}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>财务 - Threstore 开发者门户</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/partner.css?v=20" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/partner.ie.css?v=8"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="partner">
+<header id="partner_header">
+<div class="partner_header_inner">
+<a class="partner_logo" href="partner.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<nav class="partner_nav">
+<a class="" href="partner.html">仪表盘</a>
+<a class="" href="#">团队管理</a>
+<a class="" href="#">点数物品</a>
+<a class="active" href="partner-finance.html">财务</a>
+<a class="" href="#">文档</a>
+<a class="" href="#">支持</a>
+</nav>
+<div class="partner_account">
+<a class="store_link" href="index.html">商店</a>
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="partner_flash">
+</div>
+<main id="partner_main">
+<div class="app_page_head">
+<div>
+<div class="eyebrow">FINANCE / 财务中心</div>
+<h1>收入与提现</h1>
+<p class="muted">作品销售收入的 70% 归开发者所有，可申请提现到支付宝或银行卡。</p>
+</div>
+</div>
+<div class="fin_cards">
+<div class="fin_card primary">
+<div class="fin_card_label">可提现余额</div>
+<div class="fin_card_value">¥46.60</div>
+<div class="fin_card_sub">销售分成累计 ¥0.00 · 已提现 ¥0.00</div>
+</div>
+<div class="fin_card">
+<div class="fin_card_label">分成比例</div>
+<div class="fin_card_value">70%</div>
+<div class="fin_card_sub">由管理员在站点设置中配置</div>
+</div>
+<div class="fin_card">
+<div class="fin_card_label">分成记录</div>
+<div class="fin_card_value">0</div>
+<div class="fin_card_sub">最近 50 笔</div>
+</div>
+</div>
+<section class="fin_section">
+<h2>申请提现</h2>
+<form action="#" class="fin_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<div class="fin_form_row">
+<label>提现金额（元）<input max="46.6" min="1" name="amount" placeholder="不超过可提现余额" required="" step="0.01" type="number"/></label>
+<label>收款方式
+        <select name="channel"><option value="alipay">支付宝</option><option value="bank">银行卡</option><option value="wechat">微信零钱</option></select>
+</label>
+<label>收款账号<input name="account" placeholder="支付宝账号 / 银行卡号" required="" type="text"/></label>
+<label>真实姓名<input name="real_name" placeholder="与收款账户一致" required="" type="text"/></label>
+</div>
+<button class="btn_white" type="submit">提交提现申请</button>
+<p class="muted">提现申请提交后由管理员审核打款，审核期间金额不会被再次扣除，请避免重复申请。</p>
+</form>
+</section>
+<section class="fin_section">
+<h2>销售分成明细</h2>
+<p class="muted">还没有销售分成。为作品定价后，玩家购买时你会自动获得分成。</p>
+</section>
+<section class="fin_section">
+<h2>提现记录</h2>
+<p class="muted">暂无提现记录。</p>
+</section>
+</main>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

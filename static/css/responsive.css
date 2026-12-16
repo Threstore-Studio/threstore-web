@@ -1,0 +1,398 @@
+/* ============================================================
+   Threstore 响应式样式（平板 / 手机）
+   ------------------------------------------------------------
+   加载顺序在 store.css / mono-ui.css 之后，只做覆盖，不改动原有桌面样式。
+   断点：
+     1024px  平板横屏
+      900px  平板竖屏 / 小尺寸窗口
+      720px  小平板 / 大屏手机
+      480px  手机
+   ============================================================ */
+
+img, video, iframe, svg { max-width: 100%; }
+input, select, textarea, button { max-width: 100%; }
+
+/* ------------------------------------------------------------
+   1024px：平板横屏
+   ------------------------------------------------------------ */
+@media (max-width: 1024px) {
+  /* iOS Safari 对 fixed 背景支持差，小屏改为随页面滚动 */
+  body.page_bg, .login_register_page { background-attachment: scroll !important; }
+
+  #page { padding: 14px; }
+  .app_header { margin: -14px -14px 0; padding: 18px 16px 22px; }
+  .header_content { padding-top: 28px; }
+
+  .sp_side { width: 260px; }
+  .lib_shelf { width: 250px; }
+  .chat_friends { width: 250px; }
+
+  #admin_layout { padding: 16px; }
+  .admin_header_inner, .partner_header_inner { gap: 16px; padding: 0 14px; }
+
+  .cluster_main img { height: 320px; }
+  .page_bg_image img, .app_trailer, .gallery_main img { max-height: 320px; }
+
+  /* 社区：1024 下过渡为两栏（侧栏收窄，评测栏落到下方） */
+  .community_layout { grid-template-columns: 180px 1fr; }
+  .community_side { grid-column: 1 / -1; }
+}
+
+/* ------------------------------------------------------------
+   900px：平板竖屏
+   ------------------------------------------------------------ */
+@media (max-width: 900px) {
+  /* ---------- 全局顶部栏 ---------- */
+  #global_header { height: auto; }
+  #global_header .content {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    padding: 10px 14px 0;
+  }
+  #global_header .logo .logo_img { height: 30px; }
+  #global_header .logo span { font-size: 15px; }
+
+  /* 主导航：横向滑动，不换行不竖排 */
+  .supernav {
+    flex: 1 0 100%;
+    order: 3;
+    gap: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .supernav::-webkit-scrollbar { display: none; }
+  .supernav a {
+    flex: none;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: .2px;
+    padding: 2px 0 8px;
+  }
+  #global_actions { margin: 0 0 2px auto; gap: 10px; }
+  .install_btn { padding: 5px 10px; font-size: 12px; }
+  .install_btn svg { width: 12px; height: 12px; }
+  .dropdown_trigger .wallet { display: none; }
+
+  /* ---------- 商店次级导航 ---------- */
+  #store_nav_area { padding-bottom: 6px; }
+  .store_nav {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 4px 14px 6px;
+    gap: 0 2px;
+  }
+  .store_nav .tab {
+    flex: none;
+    white-space: nowrap;
+    height: 34px;
+    padding: 0 9px;
+    font-size: 13px;
+  }
+  .store_nav .searchbox {
+    order: 20;
+    flex: 1 1 180px;
+    margin: 6px 10px 2px 0;
+  }
+  .searchbox input { width: 100%; min-width: 0; box-sizing: border-box; }
+  .search_suggestions { max-height: 60vh; overflow-y: auto; }
+  .store_nav .cart_status {
+    order: 21;
+    position: static;
+    margin: 6px 0 2px;
+    align-items: center;
+  }
+  .cart_link, .wishlist_link { border-radius: 6px; }
+
+  /* 下拉面板不要超出屏幕 */
+  .nav_flyout { min-width: 0; width: auto; max-width: calc(100vw - 40px); }
+  .nav_flyout.narrow { min-width: 0; }
+  .nav_flyout .col { min-width: 140px; }
+  .nav_flyout .col.grid a { width: auto; }
+  .dropdown_menu { max-width: calc(100vw - 24px); }
+
+  /* ---------- 通用页面 ---------- */
+  .home_page_content { gap: 20px; }
+  .home_title { font-size: 18px; }
+  .page_header { flex-wrap: wrap; gap: 10px; }
+  .page_header h1 { font-size: 20px; }
+
+  /* ---------- 首页轮播 ---------- */
+  .cluster_main img { height: 280px; }
+  .cluster_info { padding: 44px 16px 14px; gap: 8px; }
+  .cluster_info .app_name { font-size: 20px; }
+  .screenshots .screenshot { width: 68px; height: 38px; }
+  .carousel .arrow { width: 34px; height: 56px; font-size: 26px; }
+
+  /* ---------- 游戏页 ---------- */
+  .apphub_AppName { font-size: 26px; }
+  .app_gallery { grid-template-columns: repeat(2, 1fr); }
+  .gallery_thumbs { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+  .app_header { min-height: 0; }
+
+  /* ---------- 社区 ---------- */
+  .community_layout { display: block; }
+  .community_nav, .community_side { width: auto; margin-bottom: 14px; }
+  .community_nav a { padding: 8px 0; }
+
+  /* ---------- 个人中心 / 好友 ---------- */
+  .sp_layout { flex-direction: column; }
+  .sp_side { width: 100%; }
+  body.steam_profile .sp_side { order: 0; }
+  .sp_header_inner { flex-wrap: wrap; gap: 12px; }
+
+  /* ---------- 库 ---------- */
+  .lib_shell { flex-direction: column; min-height: 0; }
+  .lib_shelf {
+    width: 100%;
+    max-height: 42vh;
+    border-right: 0;
+    border-bottom: 1px solid #000;
+  }
+  .lib_hero { min-height: 0; padding: 28px 16px; }
+  .lib_hero h1 { font-size: 30px; }
+
+  /* ---------- 聊天 ---------- */
+  .chat_app { flex-direction: column; height: auto; }
+  .chat_friends {
+    width: 100%;
+    max-height: 40vh;
+    border-right: 0;
+    border-bottom: 1px solid #000;
+  }
+  .chat_main { min-height: 55vh; }
+
+  /* ---------- 管理台 / 开发者门户顶栏 ---------- */
+  .admin_header_inner, .partner_header_inner {
+    height: auto;
+    min-height: 50px;
+    flex-wrap: wrap;
+    padding: 8px 14px;
+    gap: 8px 12px;
+  }
+  .admin_topnav, .partner_nav {
+    order: 3;
+    flex: 1 0 100%;
+    gap: 16px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .admin_topnav::-webkit-scrollbar, .partner_nav::-webkit-scrollbar { display: none; }
+  .admin_topnav a, .partner_nav a { flex: none; white-space: nowrap; font-size: 13px; }
+  .partner_nav a { padding: 6px 2px; }
+  .admin_account, .partner_account { margin-left: auto; gap: 10px; }
+
+  /* ---------- 页脚 ---------- */
+  .footer_top { gap: 16px; }
+  .footer_links { flex-wrap: wrap; gap: 24px; }
+  .footer_links > div { min-width: 110px; }
+}
+
+/* ------------------------------------------------------------
+   720px：小平板 / 大屏手机
+   ------------------------------------------------------------ */
+@media (max-width: 720px) {
+  #page { padding: 12px; }
+  .app_header { margin: -12px -12px 0; padding: 14px 12px 18px; }
+
+  /* 顶部：收起安装按钮的文字，只留图标 */
+  .install_btn {
+    font-size: 0;
+    gap: 0;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 9px;
+  }
+  .install_btn svg { width: 15px; height: 15px; }
+
+  .supernav { gap: 14px; }
+  .supernav a { font-size: 13px; }
+
+  /* 轮播 */
+  .cluster_main img { height: 220px; }
+  .cluster_info { padding: 40px 12px 12px; }
+  .cluster_info .app_name { font-size: 18px; }
+  .cluster_bottom { flex-wrap: wrap; gap: 8px; }
+  .carousel .arrow { display: none; }
+  .carousel_dots { margin-top: 8px; }
+
+  /* 游戏页 */
+  .apphub_AppName { font-size: 22px; }
+  .app_gallery img { height: 88px; }
+  .gallery_main img { max-height: 240px; }
+
+  /* 卡片网格：两列 */
+  .grid4, .tag_grid, .specials_grid, .library_grid,
+  .recent_games_grid, .points_home_grid, .points_grid { gap: 10px; }
+  .promo_list { grid-template-columns: 1fr; }
+
+  /* 筛选/搜索 */
+  .search_sidebar form { padding: 12px; }
+  .search_container { gap: 14px; }
+  .filter_chips, .filter_chip_row { flex-wrap: wrap; }
+
+  /* 购物车 / 结算 */
+  .cart_item { flex-wrap: wrap; gap: 10px; }
+  .cart_item img { width: 92px; height: 44px; }
+  .cart_summary, .checkout_form { width: 100%; }
+  .checkout_container, .cart_page_content { gap: 14px; }
+
+  /* 表单：单列 */
+  .inline_form { flex-wrap: wrap; }
+  .field { min-width: 0; }
+  .form_actions { flex-wrap: wrap; }
+
+  /* 表格横向滚动，避免撑破布局 */
+  #page table, .admin_content table, .partner_content table, .table_wrap {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* 页脚 */
+  .footer_logo .footer_logo_img { height: 28px; }
+  .footer_links { gap: 18px 24px; }
+
+  /* 通知弹层 */
+  .site_notice_box { margin: 12px; width: auto; }
+}
+
+/* ------------------------------------------------------------
+   480px：手机
+   ------------------------------------------------------------ */
+@media (max-width: 480px) {
+  #page { padding: 10px; }
+  .app_header { margin: -10px -10px 0; padding: 12px 10px 16px; }
+
+  #global_header .content { padding: 10px 10px 0; gap: 8px 10px; }
+  #global_header .logo .logo_img { height: 26px; }
+  .supernav { gap: 12px; }
+  .supernav a { font-size: 12.5px; }
+  #global_actions { gap: 8px; }
+  .global_action_link { font-size: 12px; }
+  .sep { display: none; }
+  .dropdown_trigger { padding: 4px 6px; font-size: 12px; }
+  .av_nav { width: 22px; height: 22px; }
+
+  .store_nav { padding: 2px 10px 6px; }
+  .store_nav .tab { padding: 0 8px; font-size: 12.5px; height: 32px; }
+
+  .home_title { font-size: 16px; }
+  .home_title_row { flex-wrap: wrap; gap: 6px; }
+
+  .cluster_main img { height: 190px; }
+  .cluster_info .app_name { font-size: 16px; }
+  .cluster_info .reason_sub { font-size: 12px; }
+  .screenshots { display: none; }
+
+  .grid4, .tag_grid, .specials_grid, .library_grid, .recent_games_grid,
+  .points_home_grid, .points_grid { gap: 8px; }
+
+  .apphub_AppName { font-size: 20px; }
+  .app_gallery { gap: 4px; }
+  .app_gallery img { height: 76px; }
+  .gallery_thumbs { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); }
+
+  .page_header h1 { font-size: 18px; }
+  .btn_primary, .btn_blue, .btn_white, .btn_grey, .btn_ghost, .btn_green { padding: 8px 12px; font-size: 13px; }
+
+  .footer_links { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+  .footer_text { font-size: 12px; }
+
+  .login_container { margin: 18px auto; padding: 20px 16px; }
+
+  .sp_layout { padding: 10px 10px 18px; }
+  .lib_hero h1 { font-size: 26px; }
+  .lib_hero p { font-size: 13px; }
+
+  .chat_compose { padding: 8px; }
+  .chat_compose input { font-size: 13px; }
+
+  /* 管理台/门户：账号区文字精简 */
+  .admin_account .who, .partner_account .who, .partner_account .store_link { display: none; }
+  .admin_badge { font-size: 10px; padding: 2px 6px; }
+}
+
+/* ------------------------------------------------------------
+   库 2.0 / 聊天 2.0 补充适配
+   ------------------------------------------------------------ */
+@media (max-width: 1024px) {
+  .lib_detail_grid { grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; padding: 20px 22px 36px; }
+  .lib_detail .lib_hero, .lib_detail .lib_hero_shade { min-height: 380px; }
+}
+
+@media (max-width: 900px) {
+  /* 聊天页小屏仍占满可视区域，靠 720px 以下的列表/会话切换 */
+  body.chat_page { display: flex; height: 100vh; height: 100dvh; overflow: hidden; }
+  body.chat_page #page { display: flex; flex-direction: column; overflow: hidden; }
+  .chat_app { flex-direction: row; flex: 1; min-height: 0; height: auto; border-bottom: 0; }
+  .chat_friends { width: 250px; max-height: none; border-right: 1px solid #1c1c1c; border-bottom: 0; }
+  .chat_main { min-height: 0; }
+
+  .lib_shelf { max-height: 48vh; }
+  .lib_detail_grid { grid-template-columns: 1fr; }
+  .lib_col_side { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+  .lib_col_side .lib_panel { margin-bottom: 0; }
+  .lib_home_view { padding: 20px 18px 36px; }
+  .lib_recent { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  body.chat_page { display: flex; }
+  .chat_app { flex-direction: row; }
+  .chat_friends { width: 100%; max-height: none; border-right: 0; }
+  .chat_main { display: none; }
+  .chat_app.thread_open .chat_friends { display: none; }
+  .chat_app.thread_open .chat_main { display: flex; flex: 1; min-height: 0; }
+  .chat_back { display: inline-flex; }
+  .chat_side_head { padding: 14px 14px 8px; }
+  .chat_thread header { padding: 10px 12px; gap: 10px; }
+  .chat_thread header .chat_person_av,
+  .chat_thread header .chat_person_av .avwrap { width: 36px; height: 36px; }
+  .chat_profile_link { padding: 4px 9px; font-size: 11px; }
+  .chat_log { padding: 14px 12px 18px; }
+  .chat_log article.chat_msg .chat_bubble { max-width: 84%; }
+  .chat_compose { padding: 8px 10px 12px; }
+  .chat_compose_hint { display: none; }
+  .chat_compose_bar { justify-content: flex-end; }
+  .chat_counter { margin-right: auto; }
+  .chat_tabs { padding: 6px 8px 0; }
+  .chat_modal_card { padding: 16px; }
+
+  .lib_detail .lib_hero, .lib_detail .lib_hero_shade { min-height: 340px; padding: 22px 18px; }
+  .lib_detail .lib_hero h1 { font-size: 28px; }
+  .lib_detail_grid { padding: 16px 14px 28px; gap: 16px; }
+  .lib_col_side { grid-template-columns: 1fr; }
+  .lib_all_grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .lib_recent { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .lib_panel { padding: 14px; }
+  .lib_shelf { max-height: 50vh; }
+  .lib_search { padding: 10px 10px 8px; }
+  .lib_filters { padding: 0 10px 8px; }
+  .lib_sort_row { padding: 0 10px 8px; }
+}
+
+@media (max-width: 480px) {
+  .lib_hero .lib_actions .lib_play { min-width: 0; width: 100%; }
+  .lib_detail .lib_meta { gap: 6px 12px; font-size: 12px; }
+  .lib_tile_name { font-size: 12.5px; }
+  .lib_tile_meta { font-size: 10.5px; }
+  .lib_ov_num { font-size: 24px; }
+  .chat_side_title { font-size: 16px; }
+}
+
+/* 通知中心：小屏固定到视口，避免左侧裁切 */
+@media (max-width: 720px) {
+  .inbox_panel {
+    position: fixed; top: 52px; left: 8px; right: 8px;
+    width: auto; max-width: none;
+  }
+}

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>好友 - Threstore</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/images/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="static/css/store.css?v=28" rel="stylesheet"/>
+<link href="static/css/mono-ui.css?v=2" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=3" rel="stylesheet"/>
+<style id="site-theme"></style>
+<!--[if IE]><link rel="stylesheet" href="static/css/store.ie.css?v=18"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="chat_page">
+<div id="global_header">
+<div class="content">
+<a class="logo" href="index.html">
+<img alt="Threstore" class="logo_img" src="static/images/logo_horizontal.png"/>
+</a>
+<nav class="supernav">
+<a class="" href="index.html">商店</a>
+<a class="" href="community.html">社区</a>
+<a class="" href="library.html">库</a>
+<a class="" href="orders.html">订单</a>
+<a class="" href="friends.html">好友<span class="nav_badge">1</span></a>
+<a class="active" href="chat.html">聊天</a>
+<a class="" href="about.html">关于</a>
+<a class="" href="support.html">客服</a>
+</nav>
+<div id="global_actions">
+<a class="install_btn" href="https://github.com/Threstore-Studio/Threstore-App/releases/latest"><svg height="14" viewbox="0 0 16 16" width="14"><path d="M7 1h2v8l3-3 1.4 1.4L8 12.8 2.6 7.4 4 6l3 3z M2 14h12v2H2z" fill="currentColor"></path></svg>安装 Threstore</a>
+<div class="inbox_widget" id="inbox_widget">
+<button aria-label="通知中心" class="inbox_bell" id="inbox_bell" title="通知中心" type="button">
+<svg aria-hidden="true" height="18" viewbox="0 0 20 20" width="18"><path d="M10 2a5 5 0 0 0-5 5v3.2c0 .6-.2 1.1-.6 1.5L3 13.5V15h14v-1.5l-1.4-1.8c-.4-.4-.6-.9-.6-1.5V7a5 5 0 0 0-5-5zm0 16a2.2 2.2 0 0 0 2.2-2H7.8A2.2 2.2 0 0 0 10 18z" fill="currentColor"></path></svg>
+<span class="inbox_badge hidden" id="inbox_badge">0</span>
+</button>
+<div class="inbox_panel" hidden="" id="inbox_panel">
+<div class="inbox_tabs">
+<button class="inbox_tab on" data-tab="events" type="button">消息 <span class="inbox_tab_n" id="inbox_tab_msg_n"></span></button>
+<button class="inbox_tab" data-tab="downloads" type="button">下载 <span class="inbox_tab_n" id="inbox_tab_dl_n"></span></button>
+<button class="inbox_readall" id="inbox_readall" title="全部标为已读" type="button">全部已读</button>
+</div>
+<div class="inbox_list" id="inbox_list"><div class="inbox_loading">加载中…</div></div>
+<a class="inbox_footer" href="chat.html">打开聊天 ›</a>
+</div>
+</div>
+<div class="account_menu dropdown">
+<button class="dropdown_trigger" type="button">
+<span class="avwrap av_nav f_admin">
+<img alt="" src="assets/gen/avatar-1.svg"/>
+</span> DemoPlayer <span class="wallet" title="钱包余额">¥46.60</span> ▾</button>
+<div class="dropdown_menu right">
+<a href="profile-demo.html">查看我的个人资料</a>
+<a href="wallet.html">钱包余额：<b>¥46.60</b></a>
+<a href="recharge.html">充值</a>
+<a href="points-shop.html">点数商店</a>
+<a href="wallet.html">点数：<b>13,050 点</b></a>
+<a href="profile-edit.html">编辑个人资料</a>
+<a href="admin.html">管理控制台</a>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button>注销：<span>demo</span></button></form>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="flash_area">
+</div>
+<main id="page">
+<div class="chat_app" data-group="" data-with="" id="chat_page">
+<aside class="chat_friends">
+<div class="chat_side_head">
+<div class="chat_side_heading">
+<span class="chat_side_title">好友聊天</span>
+<span class="chat_side_count">4 位好友 · 1 个群</span>
+</div>
+<div class="chat_side_actions">
+<button aria-label="创建群聊" class="chat_add_toggle" id="chat_group_create_btn" title="创建群聊" type="button">
+<svg aria-hidden="true" height="14" viewbox="0 0 16 16" width="14"><path d="M7 2h2v5h5v2H9v5H7V9H2V7h5z" fill="currentColor"></path></svg>
+</button>
+<a aria-label="好友管理" class="chat_add_toggle" href="friends.html" title="好友管理">
+<svg aria-hidden="true" height="15" viewbox="0 0 16 16" width="15"><path d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 1.6c-2.6 0-4.7 1.4-4.7 3.2V15h9.4v-2.2c0-1.8-2.1-3.2-4.7-3.2zm5.4-.6a2.4 2.4 0 1 0 0-4.8 3 3 0 0 1 0 4.8zm.4 1.6c-.5 0-1 .1-1.5.2.9.7 1.4 1.7 1.4 2.8V15h2.4v-1.8c0-1.4-1.2-2.6-2.3-2.6z" fill="currentColor"></path></svg>
+</a>
+</div>
+</div>
+<div class="chat_search_wrap">
+<svg aria-hidden="true" class="chat_search_icon" height="14" viewbox="0 0 16 16" width="14"><path d="M6.5 2a4.5 4.5 0 1 0 2.8 8l3.1 3.1 1.1-1.1-3.1-3.1A4.5 4.5 0 0 0 6.5 2zm0 1.6a2.9 2.9 0 1 1 0 5.8 2.9 2.9 0 0 1 0-5.8z" fill="currentColor"></path></svg>
+<input autocomplete="off" class="chat_search" id="chat_filter" placeholder="搜索好友或群聊" type="text"/>
+</div>
+<div class="chat_groups" data-chat-list="">
+<div class="chat_group">
+<h4>群聊 <span>1</span></h4>
+<button class="chat_person chat_group_row" data-group="1" data-name="测试群聊" type="button">
+<span class="chat_group_icon">#</span>
+<span class="chat_who">
+<span class="chat_who_top">
+<b>测试群聊</b>
+<time>22:44</time>
+</span>
+<i>2 位成员</i>
+<em class="chat_preview">群消息测试</em>
+</span>
+</button>
+</div>
+<div class="chat_group">
+<h4>游戏中 <span>0</span></h4>
+<p class="chat_none">没有正在玩的好友</p>
+</div>
+<div class="chat_group">
+<h4>在线 <span>0</span></h4>
+<p class="chat_none">没有在线的好友</p>
+</div>
+<div class="chat_group">
+<h4>离线 <span>4</span></h4>
+<button class="chat_person" data-friend="2" data-name="nova nova" data-unread="0" title="离线 · 最后在线 1 天前" type="button">
+<span class="chat_person_av">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-2.svg"/>
+</span>
+<span class="chat_dot"></span>
+</span>
+<span class="chat_who">
+<span class="chat_who_top">
+<b>Nova</b>
+<time>22:27</time>
+<em class="chat_badge" hidden=""></em>
+</span>
+<i class="">离线 · 最后在线 1 天前</i>
+<em class="chat_preview">联动私信测试</em>
+</span>
+</button><button class="chat_person" data-friend="5" data-name="orion orion" data-unread="0" title="离线 · 最后在线 1 天前" type="button">
+<span class="chat_person_av">
+<span class="avwrap">
+<img alt="" src="assets/gen/avatar-5.svg"/>
+</span>
+<span class="chat_dot"></span>
+</span>
+<span class="chat_who">
+<span class="chat_who_top">
+<b>Orion</b>
+<em class="chat_badge" hidden=""></em>
+</span>
+<i class="">离线 · 最后在线 1 天前</i>
+</span>
+</button><button class="chat_person" data-friend="3" data-name="pixelcat pixel" data-unread="0" title="离线 · 最后在线 1 天前" type="button">
+<span class="chat_person_av">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-3.svg"/>
+</span>
+<span class="chat_dot"></span>
+</span>
+<span class="chat_who">
+<span class="chat_who_top">
+<b>PixelCat</b>
+<time>22:40</time>
+<em class="chat_badge" hidden=""></em>
+</span>
+<i class="">离线 · 最后在线 1 天前</i>
+<em class="chat_preview">我：测试消息 hello</em>
+</span>
+</button><button class="chat_person" data-friend="4" data-name="月见 luna" data-unread="0" title="离线 · 最后在线 1 天前" type="button">
+<span class="chat_person_av">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-4.svg"/>
+</span>
+<span class="chat_dot"></span>
+</span>
+<span class="chat_who">
+<span class="chat_who_top">
+<b>月见</b>
+<em class="chat_badge" hidden=""></em>
+</span>
+<i class="">离线 · 最后在线 1 天前</i>
+</span>
+</button>
+</div>
+<p class="chat_none chat_search_none" hidden="" id="chat_search_none">没有匹配的好友或群聊。</p>
+</div>
+<a class="chat_me" href="profile-demo.html" title="查看我的个人资料">
+<span class="avwrap f_admin">
+<img alt="" src="assets/gen/avatar-1.svg"/>
+</span>
+<span class="chat_who"><b>DemoPlayer</b><i class="on">在线</i></span>
+</a>
+</aside>
+<section class="chat_main">
+<div class="chat_tabs" hidden="" id="chat_tabs"></div>
+<div class="chat_thread" data-chat-thread="">
+<div class="chat_blank">
+<span aria-hidden="true" class="chat_blank_icon">
+<svg fill="none" height="30" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="30">
+<path d="M21 12a8 8 0 0 1-8 8H5.5L3 22V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"></path>
+<path d="M8 10h8M8 14h5"></path>
+</svg>
+</span>
+<strong>选择一位好友或群聊开始聊天</strong>
+<span>左侧好友列表按「游戏中 / 在线 / 离线」分组；点击顶部「＋」可以创建群聊。</span>
+<div class="chat_recent">
+<h5>最近消息</h5>
+<button class="chat_recent_item" data-friend="2" type="button">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-2.svg"/>
+</span>
+<span class="chat_recent_who">
+<b>Nova</b>
+<em>联动私信测试</em>
+</span>
+<em class="chat_badge" hidden=""></em>
+</button>
+<button class="chat_recent_item" data-friend="3" type="button">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-3.svg"/>
+</span>
+<span class="chat_recent_who">
+<b>PixelCat</b>
+<em>我：测试消息 hello</em>
+</span>
+<em class="chat_badge" hidden=""></em>
+</button>
+</div>
+</div>
+</div>
+</section>
+<template id="chat_blank_tpl">
+<div class="chat_blank">
+<span aria-hidden="true" class="chat_blank_icon">
+<svg fill="none" height="30" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="30">
+<path d="M21 12a8 8 0 0 1-8 8H5.5L3 22V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"></path>
+<path d="M8 10h8M8 14h5"></path>
+</svg>
+</span>
+<strong>选择一位好友或群聊开始聊天</strong>
+<span>左侧好友列表按「游戏中 / 在线 / 离线」分组；点击顶部「＋」可以创建群聊。</span>
+<div class="chat_recent">
+<h5>最近消息</h5>
+<button class="chat_recent_item" data-friend="2" type="button">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-2.svg"/>
+</span>
+<span class="chat_recent_who">
+<b>Nova</b>
+<em>联动私信测试</em>
+</span>
+<em class="chat_badge" hidden=""></em>
+</button>
+<button class="chat_recent_item" data-friend="3" type="button">
+<span class="avwrap f_dev">
+<img alt="" src="assets/gen/avatar-3.svg"/>
+</span>
+<span class="chat_recent_who">
+<b>PixelCat</b>
+<em>我：测试消息 hello</em>
+</span>
+<em class="chat_badge" hidden=""></em>
+</button>
+</div>
+</div></template>
+<div class="chat_modal" hidden="" id="chat_group_modal">
+<div class="chat_modal_card">
+<h3>创建群聊</h3>
+<form action="#" id="chat_group_form" method="post" onsubmit="return false">
+<input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/>
+<div class="field">
+<label>群聊名称</label>
+<input autocomplete="off" maxlength="40" name="name" required="" type="text"/>
+</div>
+<div class="field">
+<label>选择成员（好友）</label>
+<div class="chat_group_picks">
+<label class="chat_group_pick"><input name="members" type="checkbox" value="2"/> Nova</label>
+<label class="chat_group_pick"><input name="members" type="checkbox" value="5"/> Orion</label>
+<label class="chat_group_pick"><input name="members" type="checkbox" value="3"/> PixelCat</label>
+<label class="chat_group_pick"><input name="members" type="checkbox" value="4"/> 月见</label>
+</div>
+</div>
+<div class="form_actions">
+<button class="btn_primary" type="submit">创建</button>
+<button class="btn_ghost" id="chat_group_cancel" type="button">取消</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<footer id="footer">
+<div class="footer_content">
+<div class="footer_top">
+<div class="footer_logo"><img alt="Threstore" class="footer_logo_img" src="static/images/logo_horizontal.png"/></div>
+<div class="footer_text">
+<p>© 2026 Threstore。YOUR RESOURCE. YOUR HUB.</p>
+</div>
+<div class="footer_links">
+<div><h6>Threstore</h6><a href="about.html">关于 Threstore</a><a href="community.html">社区</a><a href="support.html">客服</a><a href="partner.html">开发者门户</a></div>
+<div><h6>商店</h6><a href="search.html">全部作品</a><a href="search-software.html">软件</a><a href="points-shop.html">点数商店</a></div>
+<div><h6>账户</h6><a href="library.html">我的库</a><a href="wallet.html">钱包</a><a href="wishlist.html">愿望单</a></div>
+</div>
+</div>
+</div>
+</footer>
+<script src="static/js/store.js?v=2"></script>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>

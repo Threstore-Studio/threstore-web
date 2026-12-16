@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="950d2dfdf41c7c8eb17e4f4755e73235" name="csrf-token"/>
+<title>评测审核 - 管理控制台</title>
+<link href="static/images/icon.ico" rel="icon" type="image/x-icon"/>
+<link href="static/images/favicon-32.png" rel="icon" type="image/png"/>
+<link href="static/css/admin.css?v=5" rel="stylesheet"/>
+<link href="static/css/responsive.css?v=1" rel="stylesheet"/>
+<!--[if IE]><link rel="stylesheet" href="static/css/admin.ie.css?v=3"><![endif]-->
+<link href="assets/demo.css" rel="stylesheet"/></head>
+<body class="admin">
+<header id="admin_header">
+<div class="admin_header_inner">
+<div class="admin_brand">
+<a class="admin_logo" href="index.html"><img alt="Threstore" class="brand_icon" src="static/images/logo_horizontal.png"/></a>
+<span class="admin_badge">管理控制台</span>
+</div>
+<nav class="admin_topnav">
+<a href="index.html">商店</a>
+<a href="partner.html">开发者门户</a>
+</nav>
+<div class="admin_account">
+<span class="who">DemoPlayer</span>
+<form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="logout_btn" type="submit">注销</button></form>
+</div>
+</div>
+</header>
+<div id="admin_layout">
+<aside id="admin_sidebar">
+<nav>
+<a class="" href="admin.html">仪表盘</a>
+<a class="" href="admin-users.html">用户管理</a>
+<a class="" href="admin-games.html">游戏管理</a>
+<a class="" href="admin-game-reviews.html">上架审核</a>
+<a class="" href="admin-developer-reviews.html">开发者审核</a>
+<a class="active" href="admin-reviews.html">评测审核</a>
+<a class="" href="admin-orders.html">订单</a>
+<a class="" href="admin-topups.html">充值记录</a>
+<a class="" href="admin-payouts.html">提现审核</a>
+<a class="" href="admin-keys.html">密钥审计</a>
+<a class="" href="admin-notices.html">站内通知</a>
+<a class="" href="admin.html">点数商店</a>
+<a class="" href="admin-settings.html">站点设置</a>
+</nav>
+</aside>
+<main id="admin_main">
+<div id="admin_flash">
+</div>
+<div class="admin_page_head">
+<h1>评测审核</h1>
+<p>最近 100 条评测。</p>
+</div>
+<div class="panel">
+<table class="data_table">
+<thead><tr><th>#</th><th>用户</th><th>游戏</th><th>评测</th><th>态度</th><th>时间</th><th>操作</th></tr></thead>
+<tbody>
+<tr>
+<td>18</td>
+<td>PixelCat</td>
+<td>Threstore Studio 工具集</td>
+<td class="review_body">打包上传省了不少事，希望增加更多渠道管理功能。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-10-21</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>17</td>
+<td>月见</td>
+<td>深空农场</td>
+<td class="review_body">从一片荒凉到满眼绿色，成就感拉满。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-10-24</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>16</td>
+<td>Nova</td>
+<td>深空农场</td>
+<td class="review_body">免费还能这么耐玩，小行星农场太上头了。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-10-27</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Orion</td>
+<td>极速环线</td>
+<td class="review_body">手感很扎实，环形赛道的设计很有速度感。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-10-30</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>14</td>
+<td>Nova</td>
+<td>星港物流</td>
+<td class="review_body">很放松的模拟游戏，适合睡前玩一会儿。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-02</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>13</td>
+<td>Echo</td>
+<td>夜行档案</td>
+<td class="review_body">被吓到了好几次，解谜部分也很有意思。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-05</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>12</td>
+<td>月见</td>
+<td>夜行档案</td>
+<td class="review_body">氛围满分，但流程偏短，希望有更多档案。</td>
+<td><span class="pill banned">不推荐</span></td>
+<td>2026-11-08</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Nova</td>
+<td>像素修道院</td>
+<td class="review_body">一口气通关，隐藏结局值得二周目。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-11</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Orion</td>
+<td>像素修道院</td>
+<td class="review_body">像素美术很精致，谜题难度曲线也比较友好。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-14</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>9</td>
+<td>PixelCat</td>
+<td>像素修道院</td>
+<td class="review_body">关卡设计非常巧妙，钟声重排结构这个点子太棒了。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-17</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>8</td>
+<td>PixelCat</td>
+<td>余烬列车</td>
+<td class="review_body">资源管理很扎实，车厢改造的深度超出预期。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-20</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>7</td>
+<td>DemoPlayer</td>
+<td>余烬列车</td>
+<td class="review_body">每一站的选择都很难，但正是这种取舍让人上头。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-23</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>6</td>
+<td>月见</td>
+<td>潮汐纪元</td>
+<td class="review_body">美术和配乐都很舒服，适合下班后慢慢玩。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-26</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Nova</td>
+<td>潮汐纪元</td>
+<td class="review_body">潮汐机制很有新意，规划城市的时候真的会忘记时间。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-11-29</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Orion</td>
+<td>VOID SIGNAL</td>
+<td class="review_body">流程偏短，后半段有些重复，期待后续更新。</td>
+<td><span class="pill banned">不推荐</span></td>
+<td>2026-12-02</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>3</td>
+<td>月见</td>
+<td>VOID SIGNAL</td>
+<td class="review_body">信号塔那段的音效设计太绝了，建议戴耳机。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-12-05</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>2</td>
+<td>PixelCat</td>
+<td>VOID SIGNAL</td>
+<td class="review_body">画面干净，操作手感意外地顺滑，推荐给喜欢科幻解谜的朋友。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-12-08</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+<tr>
+<td>1</td>
+<td>Nova</td>
+<td>VOID SIGNAL</td>
+<td class="review_body">节奏非常紧凑，空间站的压迫感做得很好。第三章之后完全停不下来。</td>
+<td><span class="pill ok">推荐</span></td>
+<td>2026-12-11</td>
+<td class="actions"><form action="#" method="post" onsubmit="return false"><input name="csrf" type="hidden" value="950d2dfdf41c7c8eb17e4f4755e73235"/><button class="btn_sm danger">删除</button></form></td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+<div id="tr-demo-badge"><span class="dot"></span><span>静态演示站点</span><a href="https://github.com/Threstore-Studio/Threstore" rel="noopener" target="_blank">源码 ↗</a></div><script src="assets/demo.js"></script></body>
+</html>
